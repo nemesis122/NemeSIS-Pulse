@@ -11,6 +11,12 @@ Pulse turns your hardware readings into a row of working instruments along any e
 **82 Classic Tank · 01 Blackwater · 97 Black Diamond Elite**  
 Classic Tank puts the readings beside the glass. Blackwater gives the tank the full width of the sidebar. Black Diamond Elite adds a faceted chamber and a swirling drain. All screenshots use sample readings.
 
+## Choose a screen edge
+
+In **Position & Layout**, choose **Left** or **Right** for a full-height sidebar. Choose **Top** or **Bottom** for a compact horizontal bar. The four views show Classic Tank in Black Titanium with the same sample readings.
+
+[![NemeSIS Pulse on the left, right, top and bottom of a monitor](gallery/screen-positions.webp)](https://raw.githubusercontent.com/nemesis122/NemeSIS-Pulse/main/gallery/screen-positions.webp)
+
 ## Getting started
 
 1. Download the **Windows x64 ZIP** above. The automatic GitHub source archives contain the public documentation and screenshots.
