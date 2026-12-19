@@ -1,10 +1,10 @@
 # NemeSIS Pulse
 
-**[Download Pulse 1.0.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.0.0/NemeSIS-Pulse-1.0.0-Windows-x64.zip)** · [Official website](https://nemesis122.github.io/NemeSIS-Pulse/) · [Release notes](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.0.0) · [Setup](#getting-started) · [Design Studio](#design-studio)
+**[Download Pulse 1.1.1 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.1.1/NemeSIS-Pulse-1.1.1-Windows-x64.zip)** · [Official website](https://nemesis122.github.io/NemeSIS-Pulse/) · [Release notes](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.1.1) · [Setup](#getting-started) · [Design Studio](#design-studio)
 
 Pulse turns your hardware readings into a row of working instruments along any edge of your screen. Watch the water rise with CPU load, see which threads are busy and spot a spike in disk activity without opening another window.
 
-**108 designs in seven collections** · Portable Windows x64 app · Free for personal, non-commercial use
+**128 designs in seven collections** · Portable Windows x64 app · Free for personal, non-commercial use
 
 ![Classic Tank in Black Titanium, Blackwater and Black Diamond Elite](gallery/glass.png)
 
@@ -19,7 +19,7 @@ In **Position & Layout**, choose **Left** or **Right** for a full-height sidebar
 
 ## Getting started
 
-1. Download the **Windows x64 ZIP** above. The automatic GitHub source archives contain the public documentation and screenshots.
+1. Download the **Windows x64 ZIP** above. The automatic GitHub source archives contain the public website, documentation and screenshots.
 2. Extract the entire package to a writable folder. Run **NemeSIS Pulse.exe**. The .NET runtime is included.
 3. Open the sliders at the top of the sidebar. In **Designs**, hover over a card to preview it. Click to apply it or select the heart to save a favourite.
 4. Choose **Position & Layout** to select your monitor and screen edge. Enable **Reserve space** to keep maximised windows clear of Pulse.
@@ -27,7 +27,19 @@ In **Position & Layout**, choose **Left** or **Right** for a full-height sidebar
 
 Pulse starts with **82 Classic Tank** in **Black Titanium**. Settings live in `pulse-settings.json` beside the executable. To keep your profiles when moving Pulse, exit from the tray first and copy the settings file into the new folder.
 
-## Twelve featured designs
+## Featured designs
+
+### New in 1.1.1
+
+**20 new Crystal Instruments** bring the collection to 22 designs. Search for a number in Design Studio or [browse all 128 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs).
+
+![Twin Tide, Hydro Stroke and Tidal Pendulum at three different loads](gallery/new-instruments.png)
+
+**117 Twin Tide · 125 Hydro Stroke · 127 Tidal Pendulum**
+
+Twin Tide feeds a glass chamber from both sides. Hydro Stroke pushes water through a cylinder and opens again under sustained load. Tidal Pendulum suspends a moving weight over the water.
+
+**Appearance → Glass scale** adds 0, 50 and 100 to tanks with enough room. Narrower vessels use short ticks or stay clear. The scale is on by default and can be switched off. For exact readings, use the numbers next to each instrument.
 
 The three designs above and the nine below represent all seven collections. Search by number or name within **All** to find a design.
 
@@ -63,7 +75,7 @@ Studio Zero pairs a needle with a temperature scale. Black Meridian uses round d
 | Crystal Motion | 18 | Floating, falling and flowing elements |
 | Crystal Mechanics | 20 | Pistons, valves and rotating instruments |
 | Crystal Signature | 10 | Faceted glass, optical effects and deep chambers |
-| Crystal Instruments | 2 | Studio Zero and Black Meridian |
+| Crystal Instruments | 22 | Studio Zero, Black Meridian and 20 new instruments from 117 to 136 |
 | Hardware | 7 | Motherboards, racks and workstation layouts |
 
 ### Position & Layout
@@ -74,7 +86,7 @@ Dock Pulse on the left, right, top or bottom. A horizontal layout uses compact i
 
 ### Appearance
 
-![Black Titanium, Chrome, Black Diamond, text and colour controls](gallery/settings-appearance.png)
+![Metal finishes, glass scale, text size and colour controls](gallery/settings-appearance.png)
 
 Select **Black Titanium**, **Chrome** or **Black Diamond**. Adjust text size, colours and temperature units. Side pipes and the moving light streak start switched off.
 

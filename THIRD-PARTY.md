@@ -1,6 +1,6 @@
 # Third-party components
 
-The [Windows download](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.0.0) includes license texts in `Notices`. Open **Design Studio → About → Notices** to read them in Pulse. The personal use restriction applies to the original Pulse software and artwork. Each dependency keeps its own license.
+The [Windows download](https://github.com/nemesis122/NemeSIS-Pulse/releases/latest) includes license texts in `Notices`. Open **Design Studio → About → Notices** to read them in Pulse. The personal use restriction applies to the original Pulse software and artwork. Each dependency keeps its own license.
 
 ## Sensor libraries
 

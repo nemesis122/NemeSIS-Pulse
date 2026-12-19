@@ -100,7 +100,7 @@ toggles('#loads',k=>{level=k;updateDesign()});
 const copy={
   designs:$('#studio-text').textContent,
   water:'Tune the waves, bubbles and reflections. Set the temperature that turns the coolant red and preview it with a simulated load test.',
-  appearance:'Choose Black Titanium, Chrome or Black Diamond. Adjust the size and colour of the readings and switch between Celsius and Fahrenheit.',
+  appearance:'Glass scale is on by default. Turn it off for clear glass. Choose Black Titanium, Chrome or Black Diamond and adjust the readings.',
   layout:'Select a monitor, edge and width. Turn on Essentials to show larger readings with fewer details.'
 };
 toggles('#settings',(k,b)=>{
