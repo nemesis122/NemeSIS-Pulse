@@ -1,0 +1,24 @@
+NemeSIS Pulse 1.0.0 — Personal Use License
+Copyright © 2026 NemeSIS. All rights reserved.
+
+You may download and run NemeSIS Pulse free of charge on your own
+Windows computers for personal, non-commercial use. You may keep backup
+copies for that use.
+
+This permission covers the NemeSIS Pulse application and its original
+designs and artwork. It does not grant permission to distribute copies,
+sell or sublicense the application, modify it, extract and reuse its
+assets, or use it for business purposes. Please share the official
+download link instead of re-uploading the package.
+
+The original Pulse source code is not provided under this license.
+Third-party components remain subject to their own licenses. The
+restrictions above do not limit rights granted under those licenses,
+any separate earlier license, or rights that applicable law protects.
+
+The software is provided as is, without warranty to the extent permitted
+by law. Sensor readings depend on hardware, drivers and access rights.
+Use the manufacturer's tools to verify critical readings.
+
+Official project
+https://github.com/nemesis122/NemeSIS-Pulse
