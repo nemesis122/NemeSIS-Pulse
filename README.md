@@ -1,6 +1,6 @@
 # NemeSIS Pulse
 
-**[Download Pulse 1.0.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.0.0/NemeSIS-Pulse-1.0.0-Windows-x64.zip)** · [Release notes](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.0.0) · [Setup](#getting-started) · [Design Studio](#design-studio)
+**[Download Pulse 1.0.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.0.0/NemeSIS-Pulse-1.0.0-Windows-x64.zip)** · [Official website](https://nemesis122.github.io/NemeSIS-Pulse/) · [Release notes](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.0.0) · [Setup](#getting-started) · [Design Studio](#design-studio)
 
 Pulse turns your hardware readings into a row of working instruments along any edge of your screen. Watch the water rise with CPU load, see which threads are busy and spot a spike in disk activity without opening another window.
 
