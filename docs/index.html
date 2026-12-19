@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NemeSIS Pulse — Liquid hardware monitoring for Windows</title>
+  <meta name="description" content="See your PC's load and temperature in a liquid sidebar. Explore 108 animated designs and download the portable NemeSIS Pulse app for Windows x64.">
+  <meta name="theme-color" content="#03070b">
+  <link rel="canonical" href="https://nemesis122.github.io/NemeSIS-Pulse/">
+  <link rel="icon" href="art/logo.png">
+  <link rel="preload" href="art/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="art/water.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="release.js" defer></script>
+  <script src="catalog.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.55v-2.14c-3.21.7-3.88-1.37-3.88-1.37-.51-1.33-1.27-1.68-1.27-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.19 1.78 1.19 1.03 1.76 2.71 1.25 3.37.95.1-.74.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.2-3.1-.12-.3-.52-1.47.12-3.07 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.6.24 2.77.12 3.07a4.45 4.45 0 0 1 1.2 3.1c0 4.42-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.8.55A11.5 11.5 0 0 0 12 .7Z"/></symbol>
+  <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 1h10.4v10.4H1zm11.6 0H23v10.4H12.6zM1 12.6h10.4V23H1zm11.6 0H23V23H12.6z"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8.2v7.6l6-3.8z" fill="currentColor" stroke-width=".8"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 6v12M16 6v12" stroke-width="3"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+  <symbol id="max" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></symbol>
+  <symbol id="lines" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="wave" viewBox="0 0 36 22"><path d="M1 12h8l4-9 6.4 16L24 7l2.4 5H35" stroke-width="2.1"/></symbol>
+</svg>
+<a class="skip" href="#content">Skip to content</a>
+<header>
+ <div class="wrap navbar">
+  <a class="brand" href="#top"><img src="art/logo.png" width="44" height="44" alt=""><span>NemeSIS <b>Pulse</b></span></a>
+  <nav id="nav" aria-label="Main">
+   <a href="#designs">Designs</a>
+   <a href="#studio">Design Studio</a>
+   <a href="#layout">Layouts</a>
+   <a href="#setup">Setup</a>
+   <a href="#faq">FAQ</a>
+  </nav>
+  <a class="git" href="https://github.com/nemesis122/NemeSIS-Pulse" target="_blank" rel="noopener"><svg><use href="#github"/></svg>GitHub</a>
+  <button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg><use href="#lines"/></svg></button>
+ </div>
+</header>
+<main id="content">
+ <section class="hero" aria-labelledby="headline">
+  <div class="wrap intro">
+   <div class="copy">
+    <p class="eyebrow"><svg><use href="#wave"/></svg>Live hardware monitoring</p>
+    <h1 id="headline">Your hardware,<br><span>in motion.</span></h1>
+    <p class="lead">Watch your CPU, GPU, memory, drives and network come to life in a liquid sidebar for Windows.</p>
+    <div class="actions">
+     <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/latest"><svg><use href="#windows"/></svg>Download for Windows</a>
+     <button class="btn ghost" id="watch"><svg><use href="#play"/></svg>Watch demo</button>
+    </div>
+    <div class="version"><a href="https://github.com/nemesis122/NemeSIS-Pulse/releases/latest">Release notes<span id="release-tag"></span></a><i></i>Windows x64<i></i>Free for personal use</div>
+   </div>
+   <div class="stage" aria-label="Animated Pulse sidebars with simulated readings">
+    <button class="panel p-left" data-id="97" aria-label="View Black Diamond Elite"><video muted playsinline loop preload="none" poster="screens/97-cool.webp" src="art/prism.mp4" aria-hidden="true"></video></button>
+    <button class="panel p-right" data-id="57" aria-label="View Liquid Gyroscope"><video muted playsinline loop preload="none" poster="screens/57-cool.webp" src="art/orbit.mp4" aria-hidden="true"></video></button>
+    <button class="panel p-middle" data-id="1" aria-label="View Blackwater"><video muted playsinline loop preload="none" poster="screens/1-cool.webp" src="art/blackwater.mp4" aria-hidden="true"></video></button>
+   </div>
+  </div>
+  <button id="motion" aria-label="Pause animations" class="iconbutton"><svg><use href="#pause"/></svg></button>
+ </section>
+ <section class="gallery section" id="designs">
+  <div class="wrap">
+   <div class="gallery-title">
+    <div><p class="kicker">108 designs <i></i> 7 collections</p><h2>Design gallery</h2></div>
+    <label class="search"><svg><use href="#search"/></svg><input type="search" id="searchbox" placeholder="Search designs" aria-label="Search designs by name or number"></label>
+   </div>
+   <div class="filters" aria-label="Filter by design collection" role="group" id="filters"></div>
+   <div id="grid"></div>
+   <div id="empty" hidden><h3>No matching designs</h3><button class="btn ghost" id="reset">Reset filters</button></div>
+   <div class="more"><span id="count" aria-live="polite"></span><button class="btn ghost" id="more">Show more designs</button></div>
+  </div>
+ </section>
+ <section class="section split" id="studio">
+  <div class="wrap duo">
+   <div class="details"><p class="kicker">Design Studio</p><h2>Make it yours.</h2>
+    <p class="blurb">Choose a design, fine-tune the water and save a profile for each setup.</p>
+    <div class="selectors" id="settings" role="group" aria-label="Explore Design Studio">
+     <button data-key="designs" aria-pressed="true">Designs</button>
+     <button data-key="appearance" aria-pressed="false">Appearance</button>
+     <button data-key="water" aria-pressed="false">Water &amp; Animation</button>
+     <button data-key="layout" aria-pressed="false">Position &amp; Layout</button>
+    </div>
+    <p id="studio-text" class="note" aria-live="polite">Hover over a design in Pulse to see it move. Save your favourites with the heart and use Load test to preview high temperatures.</p>
+   </div>
+   <button class="enlarge" aria-label="Enlarge Design Studio screenshot"><img src="art/settings-designs.png" alt="Design chooser in Pulse" loading="lazy"><span class="iconbutton"><svg><use href="#max"/></svg></span></button>
+  </div>
+ </section>
+ <section class="section" id="layout">
+  <div class="wrap duo">
+   <div class="details">
+    <p class="kicker">Screen layouts</p><h2>Pick an edge.</h2>
+    <p class="blurb">Use the full sidebar on either side of your monitor or a compact bar along the top or bottom.</p>
+    <div class="selectors edge" id="edges" role="group" aria-label="Preview screen edge">
+     <button data-key="left" aria-pressed="false">Left</button><button data-key="right" aria-pressed="true">Right</button>
+     <button data-key="top" aria-pressed="false">Top</button><button data-key="bottom" aria-pressed="false">Bottom</button>
+    </div>
+    <p class="note">Turn on Reserve space to keep maximised windows clear of Pulse. You can also hide it when a game goes full screen.</p>
+   </div>
+   <button class="enlarge monitor" aria-label="Enlarge monitor example"><img src="art/right.webp" alt="Classic Tank on the right edge of a monitor" loading="lazy"><span class="iconbutton"><svg><use href="#max"/></svg></span></button>
+  </div>
+ </section>
+ <section class="section split" id="setup">
+  <div class="wrap">
+   <p class="kicker">Quick setup</p><h2>Get started on Windows.</h2>
+   <ol class="steps">
+    <li><h3>Extract the ZIP</h3><p>Download the Windows x64 package and extract it into a writable folder. The .NET runtime is included.</p></li>
+    <li><h3>Start Pulse</h3><p>Open <strong>NemeSIS Pulse.exe</strong>. Select the sliders at the top of the sidebar to open Design Studio.</p></li>
+    <li><h3>Choose your sensors</h3><p>Select your GPU, drives and network adapter under Sensors. Save your layout in Profiles.</p></li>
+   </ol>
+   <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/latest"><svg><use href="#windows"/></svg>Download for Windows</a>
+   <a class="release" href="https://github.com/nemesis122/NemeSIS-Pulse/releases/latest">Release notes &amp; checksum</a>
+  </div>
+ </section>
+ <section class="section" id="faq">
+  <div class="wrap faq">
+   <div><p class="kicker">FAQ</p><h2>Questions</h2></div>
+   <div>
+    <details><summary>Is Pulse free?</summary><p>Yes, for private, non-commercial use. The <a href="https://github.com/nemesis122/NemeSIS-Pulse/blob/main/LICENSE">Personal Use License</a> covers the app and designs. Share the official download page with friends.</p></details>
+    <details><summary>What do the water and colours mean?</summary><p>CPU and GPU load control the water level. Temperature changes its colour. Memory responds to usage, drives to temperature and activity, and network tubes to download and upload rates. The previews on this site use simulated readings.</p></details>
+    <details><summary>Why are some readings missing?</summary><p>Sensor support varies by device. If Pulse reports restricted access, open System and choose Restart as admin. Some CPU sensors need the optional <a href="https://pawnio.eu/">PawnIO driver</a>. Pulse can verify the installer before asking for permission.</p></details>
+    <details><summary>Can I use Pulse in German?</summary><p>Design Studio supports English and German. The labels on the sidebar stay in English.</p></details>
+    <details><summary>Can Pulse start with Windows?</summary><p>Yes. In Design Studio, open System and enable Start with Windows.</p></details>
+    <details><summary>How do I keep my profiles when updating?</summary><p>Exit Pulse from the notification area. Keep <code>pulse-settings.json</code> beside the new executable when moving to a new folder.</p></details>
+   </div>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img src="art/logo.png" alt="" width="34" height="34"><span>NemeSIS <b>Pulse</b></span></a><a href="https://github.com/nemesis122/NemeSIS-Pulse">GitHub</a><a href="https://github.com/nemesis122/NemeSIS-Pulse/blob/main/LICENSE">License</a><a href="https://github.com/nemesis122/NemeSIS-Pulse/blob/main/THIRD-PARTY.md">Third-party notices</a><a href="art/Inter-OFL.txt">Inter font</a></div></footer>
+
+<dialog id="viewer" aria-labelledby="look-title">
+ <div class="photo-content">
+  <img id="look" alt="" tabindex="0" role="button" aria-label="Enlarge sidebar preview">
+  <div class="self">
+   <button class="iconbutton x" aria-label="Close design"><svg><use href="#close"/></svg></button>
+   <p id="family" class="kicker"></p><h2 id="look-title"></h2>
+   <p class="caption">Compare the same sidebar at three levels of activity.</p>
+   <div class="selectors" id="loads" role="group" aria-label="Simulated activity"><button data-key="cool" aria-pressed="true">Normal</button><button data-key="warm" aria-pressed="false">Busy</button><button data-key="hot" aria-pressed="false">Peak</button></div>
+   <p class="sample">Simulated readings</p>
+   <div class="change"><button id="prev">Previous</button><button id="next">Next</button></div>
+  </div>
+ </div>
+</dialog>
+<dialog id="movie" aria-label="Watch a load test in three designs"><div class="movie-title"><div><b>Pulse under load</b><span>15 seconds · Simulated readings</span></div><button class="iconbutton x" aria-label="Close video"><svg><use href="#close"/></svg></button></div><video id="demo" controls playsinline preload="none" src="art/pulse.mp4"></video></dialog>
+<dialog id="lightbox" aria-label="Full-size preview"><button class="iconbutton x" aria-label="Close preview"><svg><use href="#close"/></svg></button><img alt="" id="zoom"></dialog>
+</body></html>
