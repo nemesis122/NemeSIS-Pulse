@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NemeSIS Pulse — Liquid hardware monitoring for Windows</title>
-  <meta name="description" content="See your PC's load and temperature in a liquid sidebar. Explore 128 animated designs and download the portable NemeSIS Pulse app for Windows x64.">
+  <meta name="description" content="See your PC's load and temperature in a liquid sidebar. Explore 228 animated designs and download the portable NemeSIS Pulse app for Windows x64.">
   <meta name="theme-color" content="#03070b">
   <link rel="canonical" href="https://nemesis122.github.io/NemeSIS-Pulse/">
   <link rel="icon" href="art/logo.png">
   <link rel="preload" href="art/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="art/water.webp" as="image">
-  <link rel="stylesheet" href="style.css">
-  <script src="release.js?v=111" defer></script>
-  <script src="catalog.js?v=111" defer></script>
-  <script src="site.js?v=111" defer></script>
+  <link rel="stylesheet" href="style.css?v=120">
+  <script src="release.js?v=120" defer></script>
+  <script src="catalog.js?v=120" defer></script>
+  <script src="site.js?v=120" defer></script>
 </head>
 <body id="top">
 <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -46,9 +46,9 @@
  <section class="hero" aria-labelledby="headline">
   <div class="wrap intro">
    <div class="copy">
-    <p class="eyebrow"><svg><use href="#wave"/></svg>NemeSIS Pulse 1.1.1</p>
+    <p class="eyebrow"><svg><use href="#wave"/></svg>NemeSIS Pulse 1.2.0</p>
     <h1 id="headline">Your hardware,<br><span>in motion.</span></h1>
-    <p class="lead">Watch CPU, GPU, memory, drive and network activity in a liquid sidebar for Windows. Explore 20 new Crystal Instruments and an optional scale on the glass.</p>
+    <p class="lead">See CPU, GPU, memory, drive and network activity on your Windows desktop. Pick from 228 designs, including water-cooled PC hardware and glass instruments that respond to load.</p>
     <div class="actions">
      <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/latest"><svg><use href="#windows"/></svg>Download for Windows</a>
      <button class="btn ghost" id="watch"><svg><use href="#play"/></svg>Watch demo</button>
@@ -66,9 +66,10 @@
  <section class="gallery section" id="designs">
   <div class="wrap">
    <div class="gallery-title">
-    <div><p class="kicker">128 designs <i></i> 7 collections</p><h2>Design gallery</h2></div>
+    <div><p class="kicker">228 designs <i></i> 10 collections</p><h2>Design gallery</h2></div>
     <label class="search"><svg><use href="#search"/></svg><input type="search" id="searchbox" placeholder="Search designs" aria-label="Search designs by name or number"></label>
    </div>
+   <p class="collection-note">New in 1.2.0 · Try <strong>228 Crystal Hardware Fans</strong> for fan speeds, <strong>226 Plus</strong> for voltage readings too, or <strong>227 Compact</strong> for larger instruments. Select any design to compare three simulated loads.</p>
    <div class="filters" aria-label="Filter by design collection" role="group" id="filters"></div>
    <div id="grid"></div>
    <div id="empty" hidden><h3>No matching designs</h3><button class="btn ghost" id="reset">Reset filters</button></div>
@@ -120,7 +121,8 @@
   <div class="wrap faq">
    <div><p class="kicker">FAQ</p><h2>Questions</h2></div>
    <div>
-    <details><summary>Is Pulse free?</summary><p>Yes, for private, non-commercial use. The <a href="https://github.com/nemesis122/NemeSIS-Pulse/blob/main/LICENSE">Personal Use License</a> covers the app and designs. Share the official download page with friends.</p></details>
+    <details><summary>Is Pulse free?</summary><p>Yes, for private, non-commercial use. The <a href="https://github.com/nemesis122/NemeSIS-Pulse/blob/main/LICENSE">Personal Use License</a> covers the original application and designs. Share the official download link with friends.</p></details>
+    <details><summary>Why do the fan and power panels differ between PCs?</summary><p>Pulse shows the sensors your hardware reports. In the Hardware collection, 226 Plus can show fan speeds and power supply voltages. 228 Fans shows fan speeds only. 227 Compact leaves both panels out. Turn off Essentials to see the extra panels.</p></details>
     <details><summary>What do the water and colours mean?</summary><p>CPU and GPU load control the water level. Temperature changes its colour. Memory responds to usage, drives to temperature and activity, and network tubes to download and upload rates. The previews on this site use simulated readings.</p></details>
     <details><summary>Why are some readings missing?</summary><p>Sensor support varies by device. If Pulse reports restricted access, open System and choose Restart as admin. Some CPU sensors need the optional <a href="https://pawnio.eu/">PawnIO driver</a>. Pulse can verify the installer before asking for permission.</p></details>
     <details><summary>Can I use Pulse in German?</summary><p>Design Studio supports English and German. The labels on the sidebar stay in English.</p></details>

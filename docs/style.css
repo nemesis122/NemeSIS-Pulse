@@ -200,3 +200,10 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(12px)}
 }
 @media(max-width:410px){.filters button span{display:none}.filters button{font-size:.86rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+.collection-note{max-width:78ch;font-size:1rem;line-height:1.65;color:#adc0cf;margin:0 0 1.5rem}
+.collection-note strong{color:#e1f7ff;font-weight:600}
+@media(min-width:1181px){.filters{display:flex;justify-content:center;flex-wrap:wrap;max-width:1100px;margin-inline:auto}.filters button{flex:1 0 auto}}
+.filters button{min-width:0;white-space:normal}
+#grid .tile{display:flex;flex-direction:column}
+#grid .cardline{width:100%;flex:1}
+@media(max-width:380px){.filters button{font-size:.8rem}}

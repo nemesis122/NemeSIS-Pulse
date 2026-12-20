@@ -1,13 +1,13 @@
 'use strict';
 const $=q=>document.querySelector(q);
 const $$=q=>[...document.querySelectorAll(q)];
-const families=['Pulse','Crystal','Crystal Motion','Crystal Mechanics','Hardware','Crystal Signature','Crystal Instruments'];
+const families=['Pulse','Crystal','Crystal Motion','Crystal Mechanics','Hardware','Crystal Signature','Crystal Instruments','Water Lab','Crystal Atelier','Pulse Elements'];
 const pad=value=>String(value).padStart(2,'0');
 const esc=e=>e.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const grid=$('#grid'),viewer=$('#viewer'),demo=$('#demo'),movie=$('#movie');
 let collection=-1, shown=12, found=catalog, current, sequence, level='cool';
 const search=$('#searchbox');
-for(const group of [-1,0,1,2,3,5,6,4]){
+for(const group of [-1,0,1,2,3,4,5,6,7,8,9]){
   const button=document.createElement('button');
   button.dataset.group=group;
   button.innerHTML=(families[group]||'All')+' <span>'+(group<0?catalog.length:catalog.filter(d=>d.group===group).length)+'</span>';
@@ -99,7 +99,7 @@ viewer.addEventListener('keydown',e=>{
 toggles('#loads',k=>{level=k;updateDesign()});
 const copy={
   designs:$('#studio-text').textContent,
-  water:'Tune the waves, bubbles and reflections. Set the temperature that turns the coolant red and preview it with a simulated load test.',
+  water:'Choose Ice, Blue, Jade or Iris for cold water. Preview heat and load changes with Load test. Warning colours stay independent.',
   appearance:'Glass scale is on by default. Turn it off for clear glass. Choose Black Titanium, Chrome or Black Diamond and adjust the readings.',
   layout:'Select a monitor, edge and width. Turn on Essentials to show larger readings with fewer details.'
 };

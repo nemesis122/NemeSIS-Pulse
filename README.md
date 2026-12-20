@@ -1,112 +1,78 @@
 # NemeSIS Pulse
 
-**[Download Pulse 1.1.1 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.1.1/NemeSIS-Pulse-1.1.1-Windows-x64.zip)** · [Official website](https://nemesis122.github.io/NemeSIS-Pulse/) · [Release notes](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.1.1) · [Setup](#getting-started) · [Design Studio](#design-studio)
+**[Download Pulse 1.2.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.2.0/NemeSIS-Pulse-1.2.0-Windows-x64.zip)** · [Official website](https://nemesis122.github.io/NemeSIS-Pulse/) · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.2.0) · [Explore all 228 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs)
 
-Pulse turns your hardware readings into a row of working instruments along any edge of your screen. Watch the water rise with CPU load, see which threads are busy and spot a spike in disk activity without opening another window.
+Pulse shows CPU, GPU, memory, drive and network readings along any edge of your Windows desktop. Each glass instrument responds to sensor data. The numbers stay visible as the water moves.
 
-**128 designs in seven collections** · Portable Windows x64 app · Free for personal, non-commercial use
+**228 designs in 10 collections** · Portable Windows x64 app · Free for personal, non-commercial use
 
-![Classic Tank in Black Titanium, Blackwater and Black Diamond Elite](gallery/glass.png)
+## Crystal Hardware
 
-**82 Classic Tank · 01 Blackwater · 97 Black Diamond Elite**  
-Classic Tank puts the readings beside the glass. Blackwater gives the tank the full width of the sidebar. Black Diamond Elite adds a faceted chamber and a swirling drain. All screenshots use sample readings.
+![226 Plus with fan speeds and power supply voltages, 227 Compact with larger instruments, and 228 Fans with fan speeds](gallery/crystal-hardware.png)
 
-## Choose a screen edge
+Choose **Designs → Hardware** and search for a number. These screenshots show simulated sensor readings.
 
-In **Position & Layout**, choose **Left** or **Right** for a full-height sidebar. Choose **Top** or **Bottom** for a compact horizontal bar. The four views show Classic Tank in Black Titanium with the same sample readings.
+| Design | What it shows |
+| --- | --- |
+| 225 Crystal Hardware | The original layout with photos of PC components beside the readings |
+| 226 Crystal Hardware Plus | The glass instrument layout with fan speeds and power supply voltages |
+| 227 Crystal Hardware Compact | More room for CPU, GPU, memory, storage and network panels |
+| 228 Crystal Hardware Fans | The instrument layout with fan speeds and no separate power supply panel |
 
-[![NemeSIS Pulse on the left, right, top and bottom of a monitor](gallery/screen-positions.webp)](https://raw.githubusercontent.com/nemesis122/NemeSIS-Pulse/main/gallery/screen-positions.webp)
+The extra panels appear when sensors report values and Essentials is off. Supported systems can show up to two case fans, GPU and CPU fans, and the +12 V, +5 V and +3.3 V rails. Both network directions use your accent colour. Each can turn red independently.
 
 ## Getting started
 
-1. Download the **Windows x64 ZIP** above. The automatic GitHub source archives contain the public website, documentation and screenshots.
-2. Extract the entire package to a writable folder. Run **NemeSIS Pulse.exe**. The .NET runtime is included.
-3. Open the sliders at the top of the sidebar. In **Designs**, hover over a card to preview it. Click to apply it or select the heart to save a favourite.
-4. Choose **Position & Layout** to select your monitor and screen edge. Enable **Reserve space** to keep maximised windows clear of Pulse.
-5. Open **Sensors** to choose your GPU, drives and network adapter. Use **Load test** to preview rising levels and warning colours with simulated readings. Your hardware stays at its current workload.
+1. Download the **Windows x64 ZIP** above and extract it into a writable folder. The .NET runtime is included.
+2. Run **NemeSIS Pulse.exe**. Select the sliders at the top of the sidebar to open Design Studio.
+3. Pick a design. Use **Load test** to preview changing readings without putting the PC under load.
+4. Select a monitor and edge under **Position & Layout**. Turn on **Reserve space** to keep maximised windows clear of Pulse.
+5. Choose devices in **Sensors** and save your layout in **Profiles**.
 
-Pulse starts with **82 Classic Tank** in **Black Titanium**. Settings live in `pulse-settings.json` beside the executable. To keep your profiles when moving Pulse, exit from the tray first and copy the settings file into the new folder.
+**Updating** · Exit Pulse from the notification area. Keep a backup of `pulse-settings.json` and place it beside the new EXE to keep your profiles and favourites. The automatic archives labelled “Source code” contain this public website and its documentation. Use the Windows ZIP to run Pulse.
 
-## Featured designs
+## 100 new designs in 1.2.0
 
-### New in 1.1.1
+![190 Pour Calibre, 137 Memory Ferro and 201 Liquid Chrome at three simulated loads](gallery/collections.png)
 
-**20 new Crystal Instruments** bring the collection to 22 designs. Search for a number in Design Studio or [browse all 128 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs).
+Try **190 Pour Calibre** in Crystal Atelier for a pouring instrument, **137 Memory · Ferro** in Water Lab for magnetic fluid or **201 Liquid Chrome** in Pulse Elements for a metallic finish. These three new collections add 48, 24 and 24 designs. The four Crystal Hardware designs complete the update.
 
-![Twin Tide, Hydro Stroke and Tidal Pendulum at three different loads](gallery/new-instruments.png)
+### More favourites
 
-**117 Twin Tide · 125 Hydro Stroke · 127 Tidal Pendulum**
+![82 Classic Tank, 01 Blackwater and 97 Black Diamond Elite](gallery/glass.png)
 
-Twin Tide feeds a glass chamber from both sides. Hydro Stroke pushes water through a cylinder and opens again under sustained load. Tidal Pendulum suspends a moving weight over the water.
+**82 Classic Tank** in Black Titanium remains the default. The water level follows processor load. Temperature controls its colour when temperature tinting is enabled.
 
-**Appearance → Glass scale** adds 0, 50 and 100 to tanks with enough room. Narrower vessels use short ticks or stay clear. The scale is on by default and can be switched off. For exact readings, use the numbers next to each instrument.
+![35 Fiber Matrix, 44 Moon Drop and 57 Liquid Gyroscope](gallery/motion.png)
 
-The three designs above and the nine below represent all seven collections. Search by number or name within **All** to find a design.
+![117 Twin Tide, 125 Hydro Stroke and 127 Tidal Pendulum](gallery/new-instruments.png)
 
-### Light, droplets and moving rings
+## Screen layouts
 
-![Fiber Matrix, Moon Drop and Liquid Gyroscope](gallery/motion.png)
+![Pulse on the left, right, top and bottom edges](gallery/screen-positions.webp)
 
-**35 Fiber Matrix · 44 Moon Drop · 57 Liquid Gyroscope**  
-Compare fibre paths, falling water and a suspended instrument with moving rings.
-
-### Water under load
-
-![Black Aquarium, Liquid Mainboard XL and Twin Lock](gallery/hardware.png)
-
-**58 Black Aquarium · 75 Liquid Mainboard XL · 54 Twin Lock**  
-Follow the inlet in Black Aquarium, watch the coolant move across a motherboard or compare two connected reservoirs under heavy load.
-
-### Analogue instruments
-
-![Studio Zero, Black Meridian and Quantum Flow](gallery/instruments.png)
-
-**108 Studio Zero · 110 Black Meridian · 106 Quantum Flow**  
-Studio Zero pairs a needle with a temperature scale. Black Meridian uses round dials and a network globe. Quantum Flow traces activity around a glass sphere.
+Use the vertical sidebar on the left or right, or a compact horizontal bar on the top or bottom. New profiles start at 500 pixels wide. Existing profiles keep their saved widths.
 
 ## Design Studio
 
-![Pulse Design Studio showing the seven collections, favourites and live preview](gallery/settings-designs.png)
+![The Hardware collection and a preview of Crystal Hardware Fans](gallery/settings-designs.png)
 
-| Collection | Designs | Look |
-| --- | ---: | --- |
-| Pulse | 21 | Full-width tanks, jets and cascades |
-| Crystal | 30 | Compact glass vessels with readings beside them |
-| Crystal Motion | 18 | Floating, falling and flowing elements |
-| Crystal Mechanics | 20 | Pistons, valves and rotating instruments |
-| Crystal Signature | 10 | Faceted glass, optical effects and deep chambers |
-| Crystal Instruments | 22 | Studio Zero, Black Meridian and 20 new instruments from 117 to 136 |
-| Hardware | 7 | Motherboards, racks and workstation layouts |
+Hover over a card to preview movement. Select its heart to keep a favourite. Design Studio supports English and German. The sidebar labels stay in English.
 
-### Position & Layout
+![Screen edge, size and reserved space](gallery/settings-layout.png)
 
-![Display edge, monitor, width and reserved space controls](gallery/settings-layout.png)
+![Metal, glass and text settings](gallery/settings-appearance.png)
 
-Dock Pulse on the left, right, top or bottom. A horizontal layout uses compact instruments. Switch on **Essentials** for fewer details, or hide Pulse while a full-screen application is active.
+Choose Black Titanium, Chrome or Black Diamond. Adjust text size, colours and temperature units. Side pipes and the moving light streak can be toggled separately.
 
-### Appearance
+![Water colour and animation controls](gallery/settings-water.png)
 
-![Metal finishes, glass scale, text size and colour controls](gallery/settings-appearance.png)
+Choose **Ice**, **Blue**, **Jade** or **Iris** under **Water & Animation**. The cold-water colour also applies to the core tubes. Warning colours remain independent.
 
-Select **Black Titanium**, **Chrome** or **Black Diamond**. Adjust text size, colours and temperature units. Side pipes and the moving light streak start switched off.
+## Missing readings
 
-### Water & Animation
-
-![Water colours, temperature threshold and animation controls](gallery/settings-water.png)
-
-- **CPU and GPU** use water level for load and colour for temperature. Each core channel follows its own load and shares the CPU temperature.
-- **RAM** follows memory use. **Drives** respond to activity and temperature. Each drive has separate read and write rates.
-- **Network** tracks download and upload independently. With load colouring enabled, each direction starts warming at 500 Mbit/s.
-- In **Crystal Signature** and **Crystal Instruments**, choose Ice, Blue, Jade or Iris for cold water. Adjust waves, bubbles, reflections and the temperature at which the water turns red.
-
-### Sensors, warnings and profiles
-
-**Sensors** lets you reorder modules, choose devices and pin readings. **Warnings** controls when individual numbers change colour. **Profiles** saves different arrangements. In **System**, enable **Start with Windows** if you want Pulse to start at sign-in. The settings menu supports English and German. Sidebar labels stay in English.
-
-### Missing readings
-
-A dash indicates a missing reading. Device support varies. If Pulse reports restricted access, use **System → Restart as admin** to check again. Some CPU sensors also require the optional [PawnIO driver](https://pawnio.eu/). If it is missing, **Install PawnIO** offers to download the official installer and verify its SHA-256 before requesting Windows approval. Choose the signed standard edition.
+Available readings depend on your hardware, drivers and permissions. Check **System** if a sensor is missing. Some CPU readings require administrator access and the optional [PawnIO driver](https://pawnio.eu/). Use **Start with Windows** to configure login startup. The scheduled task uses a ten-second delay. Windows may ask for confirmation when elevated startup is configured.
 
 ## License and components
 
-NemeSIS Pulse is free for **private, non-commercial use** under the [Personal Use License](LICENSE). Please share the [official download page](https://github.com/nemesis122/NemeSIS-Pulse/releases/latest). The original Pulse source code and design files are private. [Third-party notices and source information](THIRD-PARTY.md) apply to the included libraries.
+The [Personal Use License](LICENSE) covers the original application and artwork. Please share the [official download page](https://github.com/nemesis122/NemeSIS-Pulse/releases/latest). The included dependencies retain their own [licenses and corresponding source information](THIRD-PARTY.md).
