@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NemeSIS Pulse — Liquid hardware monitoring for Windows</title>
-  <meta name="description" content="See your PC's load and temperature in a liquid sidebar. Explore 228 animated designs and download the portable NemeSIS Pulse app for Windows x64.">
+  <meta name="description" content="See your PC's load and temperature in a liquid sidebar. Explore 269 animated designs and download the portable NemeSIS Pulse app for Windows x64.">
   <meta name="theme-color" content="#03070b">
   <link rel="canonical" href="https://nemesis122.github.io/NemeSIS-Pulse/">
   <link rel="icon" href="art/logo.png">
   <link rel="preload" href="art/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="art/water.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=120">
-  <script src="release.js?v=120" defer></script>
-  <script src="catalog.js?v=120" defer></script>
-  <script src="site.js?v=120" defer></script>
+  <link rel="stylesheet" href="style.css?v=130">
+  <script src="release.js?v=130" defer></script>
+  <script src="catalog.js?v=130" defer></script>
+  <script src="site.js?v=130" defer></script>
 </head>
 <body id="top">
 <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -46,9 +46,9 @@
  <section class="hero" aria-labelledby="headline">
   <div class="wrap intro">
    <div class="copy">
-    <p class="eyebrow"><svg><use href="#wave"/></svg>NemeSIS Pulse 1.2.0</p>
+    <p class="eyebrow"><svg><use href="#wave"/></svg>NemeSIS Pulse 1.3.0</p>
     <h1 id="headline">Your hardware,<br><span>in motion.</span></h1>
-    <p class="lead">See CPU, GPU, memory, drive and network activity on your Windows desktop. Pick from 228 designs, including water-cooled PC hardware and glass instruments that respond to load.</p>
+    <p class="lead">See CPU, GPU, memory, drive and network activity on your Windows desktop. Watch a plasma arc jump, a jellyfish drift or a glass tank fill as load changes. Choose from 269 designs.</p>
     <div class="actions">
      <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/latest"><svg><use href="#windows"/></svg>Download for Windows</a>
      <button class="btn ghost" id="watch"><svg><use href="#play"/></svg>Watch demo</button>
@@ -56,9 +56,9 @@
     <div class="version"><a href="https://github.com/nemesis122/NemeSIS-Pulse/releases/latest">Release notes<span id="release-tag"></span></a><i></i>Windows x64<i></i>Free for personal use</div>
    </div>
    <div class="stage" aria-label="Animated Pulse sidebars with simulated readings">
-    <button class="panel p-left" data-id="97" aria-label="View Black Diamond Elite"><video muted playsinline loop preload="none" poster="screens/97-cool.webp" src="art/prism.mp4" aria-hidden="true"></video></button>
-    <button class="panel p-right" data-id="57" aria-label="View Liquid Gyroscope"><video muted playsinline loop preload="none" poster="screens/57-cool.webp" src="art/orbit.mp4" aria-hidden="true"></video></button>
-    <button class="panel p-middle" data-id="1" aria-label="View Blackwater"><video muted playsinline loop preload="none" poster="screens/1-cool.webp" src="art/blackwater.mp4" aria-hidden="true"></video></button>
+    <button class="panel p-left" data-id="235" aria-label="View Tesla Chamber"><video muted playsinline loop preload="none" poster="screens/235-cool.webp" src="art/tesla.mp4" aria-hidden="true"></video></button>
+    <button class="panel p-right" data-id="279" aria-label="View Glass Jellyfish"><video muted playsinline loop preload="none" poster="screens/279-cool.webp" src="art/jellyfish.mp4" aria-hidden="true"></video></button>
+    <button class="panel p-middle" data-id="82" aria-label="View Classic Tank"><video muted playsinline loop preload="none" poster="screens/82-cool.webp" src="art/classic.mp4" aria-hidden="true"></video></button>
    </div>
   </div>
   <button id="motion" aria-label="Pause animations" class="iconbutton"><svg><use href="#pause"/></svg></button>
@@ -66,10 +66,10 @@
  <section class="gallery section" id="designs">
   <div class="wrap">
    <div class="gallery-title">
-    <div><p class="kicker">228 designs <i></i> 10 collections</p><h2>Design gallery</h2></div>
+    <div><p class="kicker">269 designs <i></i> 12 collections</p><h2>Design gallery</h2></div>
     <label class="search"><svg><use href="#search"/></svg><input type="search" id="searchbox" placeholder="Search designs" aria-label="Search designs by name or number"></label>
    </div>
-   <p class="collection-note">New in 1.2.0 · Try <strong>228 Crystal Hardware Fans</strong> for fan speeds, <strong>226 Plus</strong> for voltage readings too, or <strong>227 Compact</strong> for larger instruments. Select any design to compare three simulated loads.</p>
+   <p class="collection-note">New in 1.3.0 · Explore 31 <strong>Elemental</strong> designs and 10 <strong>Kinetic</strong> designs. Select any instrument to compare three simulated loads.</p>
    <div class="filters" aria-label="Filter by design collection" role="group" id="filters"></div>
    <div id="grid"></div>
    <div id="empty" hidden><h3>No matching designs</h3><button class="btn ghost" id="reset">Reset filters</button></div>
@@ -82,13 +82,14 @@
     <p class="blurb">Choose a design and save a profile for each setup. Under Appearance, switch on Glass scale to see 0, 50 and 100 on larger tanks and fine ticks on smaller ones.</p>
     <div class="selectors" id="settings" role="group" aria-label="Explore Design Studio">
      <button data-key="designs" aria-pressed="true">Designs</button>
+     <button data-key="sensors" aria-pressed="false">Sensors</button>
      <button data-key="appearance" aria-pressed="false">Appearance</button>
      <button data-key="water" aria-pressed="false">Water &amp; Animation</button>
      <button data-key="layout" aria-pressed="false">Position &amp; Layout</button>
     </div>
     <p id="studio-text" class="note" aria-live="polite">Hover over a design in Pulse to see it move. Save your favourites with the heart and use Load test to preview high temperatures.</p>
    </div>
-   <button class="enlarge" aria-label="Enlarge Design Studio screenshot"><img src="art/settings-designs.png" alt="Design chooser in Pulse" loading="lazy"><span class="iconbutton"><svg><use href="#max"/></svg></span></button>
+   <button class="enlarge" aria-label="Enlarge Design Studio screenshot"><img src="art/settings-designs.png" alt="The Pulse design gallery with a Plasma Sphere preview" loading="lazy"><span class="iconbutton"><svg><use href="#max"/></svg></span></button>
   </div>
  </section>
  <section class="section" id="layout">
@@ -147,6 +148,6 @@
   </div>
  </div>
 </dialog>
-<dialog id="movie" aria-label="Watch a load test in three designs"><div class="movie-title"><div><b>Pulse under load</b><span>15 seconds · Simulated readings</span></div><button class="iconbutton x" aria-label="Close video"><svg><use href="#close"/></svg></button></div><video id="demo" controls playsinline preload="none" src="art/pulse.mp4"></video></dialog>
+<dialog id="movie" aria-label="Watch a load test in three designs"><div class="movie-title"><div><b>Pulse under load</b><span>15 seconds · Simulated readings</span></div><button class="iconbutton x" aria-label="Close video"><svg><use href="#close"/></svg></button></div><video id="demo" controls playsinline preload="none" src="art/pulse-130.mp4"></video></dialog>
 <dialog id="lightbox" aria-label="Full-size preview"><button class="iconbutton x" aria-label="Close preview"><svg><use href="#close"/></svg></button><img alt="" id="zoom"></dialog>
 </body></html>

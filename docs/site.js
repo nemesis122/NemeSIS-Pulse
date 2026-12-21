@@ -1,13 +1,13 @@
 'use strict';
 const $=q=>document.querySelector(q);
 const $$=q=>[...document.querySelectorAll(q)];
-const families=['Pulse','Crystal','Crystal Motion','Crystal Mechanics','Hardware','Crystal Signature','Crystal Instruments','Water Lab','Crystal Atelier','Pulse Elements'];
+const families=['Pulse','Crystal','Crystal Motion','Crystal Mechanics','Hardware','Crystal Signature','Crystal Instruments','Water Lab','Crystal Atelier','Pulse Elements','Elemental','Kinetic'];
 const pad=value=>String(value).padStart(2,'0');
 const esc=e=>e.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const grid=$('#grid'),viewer=$('#viewer'),demo=$('#demo'),movie=$('#movie');
 let collection=-1, shown=12, found=catalog, current, sequence, level='cool';
 const search=$('#searchbox');
-for(const group of [-1,0,1,2,3,4,5,6,7,8,9]){
+for(const group of [-1,...families.keys()]){
   const button=document.createElement('button');
   button.dataset.group=group;
   button.innerHTML=(families[group]||'All')+' <span>'+(group<0?catalog.length:catalog.filter(d=>d.group===group).length)+'</span>';
@@ -99,9 +99,10 @@ viewer.addEventListener('keydown',e=>{
 toggles('#loads',k=>{level=k;updateDesign()});
 const copy={
   designs:$('#studio-text').textContent,
-  water:'Choose Ice, Blue, Jade or Iris for cold water. Preview heat and load changes with Load test. Warning colours stay independent.',
+  sensors:'Choose your devices and fan sensors. You can show hardware names, the second reading line and fan speeds independently.',
+  water:'New profiles use Crystal Ultra. Choose Standard or Ultra to reduce the rendering workload. Preview a load change without stressing your PC.',
   appearance:'Glass scale is on by default. Turn it off for clear glass. Choose Black Titanium, Chrome or Black Diamond and adjust the readings.',
-  layout:'Select a monitor, edge and width. Turn on Essentials to show larger readings with fewer details.'
+  layout:'Set the vertical width from 300 to 740 pixels. New profiles start at 560 pixels. Choose a monitor and dock Pulse to any edge.'
 };
 toggles('#settings',(k,b)=>{
   $('#studio-text').textContent=copy[k];
