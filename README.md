@@ -1,14 +1,42 @@
 # NemeSIS Pulse
 
-**[Download Pulse 1.4.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.4.0/NemeSIS-Pulse-1.4.0-Windows-x64.zip)** · [Official website](https://nemesis122.github.io/NemeSIS-Pulse/) · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.4.0) · [Explore all 510 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs)
+**[Download Pulse 1.5.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.5.0/NemeSIS-Pulse-1.5.0-Windows-x64.zip)** · [Official website](https://nemesis122.github.io/NemeSIS-Pulse/) · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.5.0) · [Explore all 589 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs)
 
 Pulse shows CPU, GPU, memory, drive and network readings along any edge of your Windows desktop. Each glass instrument responds to sensor data. The numbers stay visible as the water moves.
 
-**510 designs in 15 collections** · Portable Windows x64 app · Free for personal, non-commercial use
+**589 designs in 19 collections** · Portable Windows x64 app · Free for personal, non-commercial use
 
-## New in 1.4.0
+## New in 1.5.0
 
-This release adds 241 designs in three collections. The numbers on existing designs stay the same.
+Pulse adds **79 designs in four collections**. All 510 existing designs keep their numbers. The images below show simulated readings.
+
+## Hardware Elite
+
+Fourteen machines each have three layouts. **Original** puts detailed readings on the hardware, **Focus** highlights temperature and load, and **All** adds a sensor column and the available extra readings. For the full layout, place Pulse on the left or right. On the top and bottom edges, the readings sit beside a compact view of the machine.
+
+Search for **H11** to try **595–597 Quantum Cooling**. GPU load changes the water level in three glass chambers. Heat changes the coolant colour independently for the CPU and GPU. **H08 Twin Vortex** has two counter-rotating currents, and **H12 Liquid V12** has twelve moving pistons.
+
+![Twin Vortex, Quantum Cooling and Liquid V12 at three simulated loads](gallery/elite.png)
+
+## Titanium Series
+
+Twelve glass instruments pair dark metal housings with moving water. Start with **522 Titanium Reservoir**, **532 Titanium Jet Black** or **533 Titanium True Horizon**.
+
+![Titanium Reservoir, Titanium Jet Black and Titanium True Horizon](gallery/titanium.png)
+
+## Beyond Art
+
+Choose from 22 animated scenes. Try **534 Exploded Hardware** for an inside view of a PC, **539 Mechanical Wings** for motion driven by load or **544 Crystal Whirlpool** for swirling water.
+
+![Exploded Hardware, Mechanical Wings and Crystal Whirlpool](gallery/beyond-art.png)
+
+## Beyond Monitor
+
+Choose **556 Monitor Classic**, **557 Monitor Precision** or **558 Monitor Twin** for a denser view of the readings. Mainboard sensors, integrated graphics and additional fans appear when supported and enabled.
+
+![Monitor Classic, Monitor Precision and Monitor Twin](gallery/beyond-monitor.png)
+
+## Earlier collections
 
 **Worlds** brings 25 animated scenes to the sidebar. Try 281 Golden Duet for a pair of gold figures, 283 V12 Black Edition for a working engine or 304 Mechanical Eagle for moving wings. Each scene has matching memory, drive and network instruments.
 
@@ -70,7 +98,6 @@ Try **190 Pour Calibre** in Crystal Atelier for a pouring instrument, **137 Memo
 ### More favourites
 
 ![82 Classic Tank, 01 Blackwater and 97 Black Diamond Elite](gallery/glass.png)
-
 **82 Classic Tank** in Black Titanium remains the default. The water level follows processor load. Temperature controls its colour when temperature tinting is enabled.
 
 ![35 Fiber Matrix, 44 Moon Drop and 57 Liquid Gyroscope](gallery/motion.png)
@@ -85,7 +112,7 @@ Use the vertical sidebar on the left or right, or a compact horizontal bar on th
 
 ## Design Studio
 
-![Design selection with a preview of Golden Duet](gallery/settings-designs.png)
+![Design selection with a preview of Quantum Cooling](gallery/settings-designs.png)
 
 Hover over a card to preview movement. Select its heart to keep a favourite. Design Studio supports English and German. The sidebar labels stay in English.
 
