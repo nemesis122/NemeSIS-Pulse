@@ -73,15 +73,16 @@ $$('dialog').forEach(dlg=>{
   dlg.addEventListener('close',()=>{if(dlg===movie)demo.pause();sync()});
 });
 $('#watch').onclick=()=>{show(movie);demo.currentTime=0;demo.play().catch(()=>{})};
+const screenUrl=(no,phase)=>`screens/${no}-${phase}.webp?v=140-2`;
 function updateDesign(){
   const d=sequence[current];
   $('#family').textContent=pad(d.no)+'  /  '+families[d.group]+(code(d)?'  /  '+code(d):'');
   $('#look-title').textContent=d.name;
   $('#look').alt=d.name+' with '+({cool:'normal',warm:'busy',hot:'peak'})[level]+' sample readings';
-  $('#look').src='screens/'+d.no+'-'+level+'.webp';
+  $('#look').src=screenUrl(d.no,level);
   $('#loads').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.key===level)));
   $('.change').hidden=sequence.length<2;
-  for(const phase of ['cool','warm','hot'])if(phase!==level)(new Image()).src='screens/'+d.no+'-'+phase+'.webp';
+  for(const phase of ['cool','warm','hot'])if(phase!==level)(new Image()).src=screenUrl(d.no,phase);
 }
 function navigate(step){
   current=(current+step+sequence.length)%sequence.length;
