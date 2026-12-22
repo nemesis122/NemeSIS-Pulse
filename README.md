@@ -1,22 +1,40 @@
 # NemeSIS Pulse
 
-**[Download Pulse 1.3.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.3.0/NemeSIS-Pulse-1.3.0-Windows-x64.zip)** · [Official website](https://nemesis122.github.io/NemeSIS-Pulse/) · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.3.0) · [Explore all 269 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs)
+**[Download Pulse 1.4.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.4.0/NemeSIS-Pulse-1.4.0-Windows-x64.zip)** · [Official website](https://nemesis122.github.io/NemeSIS-Pulse/) · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.4.0) · [Explore all 510 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs)
 
 Pulse shows CPU, GPU, memory, drive and network readings along any edge of your Windows desktop. Each glass instrument responds to sensor data. The numbers stay visible as the water moves.
 
-**269 designs in 12 collections** · Portable Windows x64 app · Free for personal, non-commercial use
+**510 designs in 15 collections** · Portable Windows x64 app · Free for personal, non-commercial use
 
-## New in 1.3.0
+## New in 1.4.0
 
-**Elemental** adds 31 designs. In Tesla Chamber, arcs cross the glass. In Plasma Sphere they fan out from the centre. Search for 235, 236 or 239 in Design Studio.
+This release adds 241 designs in three collections. The numbers on existing designs stay the same.
+
+**Worlds** brings 25 animated scenes to the sidebar. Try 281 Golden Duet for a pair of gold figures, 283 V12 Black Edition for a working engine or 304 Mechanical Eagle for moving wings. Each scene has matching memory, drive and network instruments.
+
+![Worlds with simulated readings in Golden Duet, V12 Black Edition and Mechanical Eagle](gallery/worlds.png)
+
+**TwinPort** places the CPU and GPU side by side in 206 layouts based on existing artwork. Use the left or right screen edge and enable both processors to see the two columns. Try 393 Twin Cylinders or look up T88 in Design Studio.
+
+![TwinPort showing Twin Cylinders, Golden Duet and Porthole at three loads](gallery/twinport.png)
+
+**Crystal Classic** adds ten designs with separate CPU and GPU panels. Start with 512 Reservoir, or compare temperature and load on separate scales in 520 Dual Thermometers and 521 Linear Gauges.
+
+![Crystal Classic showing Reservoir, Dual Thermometers and Linear Gauges](gallery/classic.png)
+
+All images use simulated readings. Choose **Load test** in Design Studio to see how a design responds without putting your PC under load.
+
+## Elemental and Kinetic
+
+Explore electric arcs in 235 Tesla Chamber and 239 High Voltage, or try 236 Plasma Sphere.
 
 ![235 Tesla Chamber, 236 Plasma Sphere and 239 High Voltage at three simulated loads](gallery/elemental.png)
 
-**Kinetic** adds 10 designs. Try the drifting jellyfish in 279, watch the pins move in 271 or see gold seams light up in 277.
+Watch the pins move in 271 Titanium Matrix, gold seams light up in 277 Black Kintsugi or jellyfish drift in 279 Glass Jellyfish.
 
 ![279 Glass Jellyfish, 271 Titanium Matrix and 277 Black Kintsugi with simulated readings](gallery/kinetic.png)
 
-New profiles start with **Crystal Ultra** and **82 Classic Tank**. We darkened the interiors of 148 designs to make the moving details easier to see. Shorter core tubes leave more space for CPU and GPU graphics in vertical layouts.
+New profiles start with **Crystal Ultra** and **82 Classic Tank**.
 
 ## Crystal Hardware
 
@@ -67,7 +85,7 @@ Use the vertical sidebar on the left or right, or a compact horizontal bar on th
 
 ## Design Studio
 
-![Design selection with a preview of Plasma Sphere](gallery/settings-designs.png)
+![Design selection with a preview of Golden Duet](gallery/settings-designs.png)
 
 Hover over a card to preview movement. Select its heart to keep a favourite. Design Studio supports English and German. The sidebar labels stay in English.
 

@@ -1,7 +1,8 @@
 'use strict';
 const $=q=>document.querySelector(q);
 const $$=q=>[...document.querySelectorAll(q)];
-const families=['Pulse','Crystal','Crystal Motion','Crystal Mechanics','Hardware','Crystal Signature','Crystal Instruments','Water Lab','Crystal Atelier','Pulse Elements','Elemental','Kinetic'];
+const families=['Pulse','Crystal','Crystal Motion','Crystal Mechanics','Hardware','Crystal Signature','Crystal Instruments','Water Lab','Crystal Atelier','Pulse Elements','Elemental','Kinetic','Worlds','TwinPort','Crystal Classic'];
+const code=d=>d.group===13?'T'+pad(d.no-305):d.group===14?'CC'+pad(d.no-511):'';
 const pad=value=>String(value).padStart(2,'0');
 const esc=e=>e.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const grid=$('#grid'),viewer=$('#viewer'),demo=$('#demo'),movie=$('#movie');
@@ -17,7 +18,7 @@ for(const group of [-1,...families.keys()]){
 }
 function refresh(){
   const q=search.value.trim().toLowerCase().replace(/^#/,'');
-  found=catalog.filter(d=>(collection<0||d.group===collection)&&(!q||(/^\d+$/.test(q)?d.no===Number(q):[d.name,families[d.group]].some(s=>s.toLowerCase().includes(q)))));
+  found=catalog.filter(d=>(collection<0||d.group===collection)&&(!q||(/^\d+$/.test(q)?d.no===Number(q):code(d).toLowerCase()===q||[d.name,families[d.group]].some(s=>s.toLowerCase().includes(q)))));
   $$('#filters button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.group)===collection)));
   grid.innerHTML=found.slice(0,shown).map(d=>`<button class="tile" data-id="${d.no}" aria-label="View ${pad(d.no)} ${esc(d.name)}"><img loading="lazy" src="gallery/${d.no}.webp" alt=""><span class="cardline"><small>${pad(d.no)}</small>${esc(d.name)}</span><span class="iconbutton"><svg><use href="#max"/></svg></span></button>`).join('');
   $('#count').textContent=Math.min(shown,found.length)+' of '+found.length+' '+(found.length===1?'design':'designs');
@@ -74,7 +75,7 @@ $$('dialog').forEach(dlg=>{
 $('#watch').onclick=()=>{show(movie);demo.currentTime=0;demo.play().catch(()=>{})};
 function updateDesign(){
   const d=sequence[current];
-  $('#family').textContent=pad(d.no)+'  /  '+families[d.group];
+  $('#family').textContent=pad(d.no)+'  /  '+families[d.group]+(code(d)?'  /  '+code(d):'');
   $('#look-title').textContent=d.name;
   $('#look').alt=d.name+' with '+({cool:'normal',warm:'busy',hot:'peak'})[level]+' sample readings';
   $('#look').src='screens/'+d.no+'-'+level+'.webp';
