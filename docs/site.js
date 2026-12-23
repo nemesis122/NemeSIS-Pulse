@@ -1,7 +1,7 @@
 'use strict';
 const $=q=>document.querySelector(q);
 const $$=q=>[...document.querySelectorAll(q)];
-const families=['Pulse','Crystal','Crystal Motion','Crystal Mechanics','Hardware','Crystal Signature','Crystal Instruments','Water Lab','Crystal Atelier','Pulse Elements','Elemental','Kinetic','Worlds','TwinPort','Crystal Classic','Titanium Series','Beyond Art','Beyond Monitor','Hardware Elite'];
+const families=['Pulse','Crystal','Crystal Motion','Crystal Mechanics','Hardware','Crystal Signature','Crystal Instruments','Water Lab','Crystal Atelier','Pulse Elements','Elemental','Kinetic','Worlds','TwinPort','Crystal Classic','Titanium Series','Beyond Art','Beyond Monitor','Hardware Elite','Clear Panel'];
 const code=d=>d.code||(d.group===13?'T'+pad(d.no-305):d.group===14?'CC'+pad(d.no-511):'');
 const pad=value=>String(value).padStart(2,'0');
 const esc=e=>e.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -20,14 +20,14 @@ function refresh(){
   const q=search.value.trim().toLowerCase().replace(/^#/,'');
   found=catalog.filter(d=>(collection<0||d.group===collection)&&(!q||(/^\d+$/.test(q)?d.no===Number(q):code(d).toLowerCase()===q||(d.group===18&&d.code.slice(0,-1).replace(/-$/,'').toLowerCase()===q)||[d.name,families[d.group]].some(s=>s.toLowerCase().includes(q)))));
   $$('#filters button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.group)===collection)));
-  grid.innerHTML=found.slice(0,shown).map(d=>`<button class="tile" data-id="${d.no}" aria-label="View ${pad(d.no)} ${esc(d.name)}"><img loading="lazy" src="gallery/${d.no}.webp?v=150" alt=""><span class="cardline"><small>${pad(d.no)}</small>${esc(d.name)}</span><span class="iconbutton"><svg><use href="#max"/></svg></span></button>`).join('');
+  grid.innerHTML=found.slice(0,shown).map(d=>`<button class="tile" data-id="${d.no}" aria-label="View ${pad(d.no)} ${esc(d.name)}"><img loading="lazy" src="gallery/${d.no}.webp?v=160" alt=""><span class="cardline"><small>${pad(d.no)}</small>${esc(d.name)}</span><span class="iconbutton"><svg><use href="#max"/></svg></span></button>`).join('');
   $('#count').textContent=Math.min(shown,found.length)+' of '+found.length+' '+(found.length===1?'design':'designs');
   $('#empty').hidden=!!found.length;
   $('.more').hidden=!found.length;
   $('#more').hidden=found.length<=12;
   $('#more').textContent=shown>=found.length?'Show fewer designs':'Show more designs';
 }
-search.addEventListener('input',()=>{shown=12;refresh()});
+search.addEventListener('input',()=>{if(search.value.trim()) collection=-1;shown=12;refresh()});
 $('#more').addEventListener('click',e=>{
   const expand=shown<found.length;
   const old=shown;
@@ -73,7 +73,7 @@ $$('dialog').forEach(dlg=>{
   dlg.addEventListener('close',()=>{if(dlg===movie)demo.pause();sync()});
 });
 $('#watch').onclick=()=>{show(movie);demo.currentTime=0;demo.play().catch(()=>{})};
-const screenUrl=(no,phase)=>`screens/${no}-${phase}.webp?v=150`;
+const screenUrl=(no,phase)=>`screens/${no}-${phase}.webp?v=160`;
 function updateDesign(){
   const d=sequence[current];
   $('#family').textContent=pad(d.no)+'  /  '+families[d.group]+(code(d)?'  /  '+code(d):'');
@@ -101,14 +101,14 @@ viewer.addEventListener('keydown',e=>{
 toggles('#loads',k=>{level=k;updateDesign()});
 const copy={
   designs:$('#studio-text').textContent,
-  sensors:'Choose your devices and fan sensors. You can show hardware names, the second reading line and fan speeds independently.',
-  water:'New profiles use Crystal Ultra. Choose Standard or Ultra to reduce the rendering workload. Preview a load change without stressing your PC.',
+  sensors:'Choose your devices and fan sensors. In Clear Panel, assign the available motherboard and fan readings or hide channels you do not need.',
+  water:'Choose Original or one of nine coolant colours. Try the Signature effect on Forest Falls with Crystal Ultra, realistic water and the inlet enabled.',
   appearance:'Glass scale is on by default. Turn it off for clear glass. Choose Black Titanium, Chrome or Black Diamond and adjust the readings.',
   layout:'Set the vertical width from 300 to 740 pixels. New profiles start at 560 pixels. Choose a monitor and dock Pulse to any edge.'
 };
 toggles('#settings',(k,b)=>{
   $('#studio-text').textContent=copy[k];
-  const img=$('#studio .enlarge img');img.src='art/settings-'+k+'.png?v=150';img.alt='Pulse Design Studio, '+b.textContent;
+  const img=$('#studio .enlarge img');img.src='art/settings-'+k+'.png?v=160';img.alt='Pulse Design Studio, '+b.textContent;
 });
 toggles('#edges',k=>{
   const img=$('.monitor img');img.src='art/'+k+'.webp';img.alt='Classic Tank on the '+k+' edge of the monitor';

@@ -1,14 +1,31 @@
 # NemeSIS Pulse
 
-**[Download Pulse 1.5.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.5.0/NemeSIS-Pulse-1.5.0-Windows-x64.zip)** · [Official website](https://nemesis122.github.io/NemeSIS-Pulse/) · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.5.0) · [Explore all 589 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs)
+**[Download Pulse 1.6.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.6.0/NemeSIS-Pulse-1.6.0-Windows-x64.zip)** · [Official website](https://nemesis122.github.io/NemeSIS-Pulse/) · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.6.0) · [Explore all 607 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs)
 
 Pulse shows CPU, GPU, memory, drive and network readings along any edge of your Windows desktop. Each glass instrument responds to sensor data. The numbers stay visible as the water moves.
 
-**589 designs in 19 collections** · Portable Windows x64 app · Free for personal, non-commercial use
+**607 designs in 20 collections** · Portable Windows x64 app · Free for personal, non-commercial use
 
-## New in 1.5.0
+## New in 1.6.0
 
-Pulse adds **79 designs in four collections**. All 510 existing designs keep their numbers. The images below show simulated readings.
+**Clear Panel** adds 18 designs, numbered **601–618**. Keep an eye on clocks, power, voltage and fan speeds while a waterfall, a needle or a mechanical movement responds to your PC. Readings start in white. The core tubes follow each design’s palette and warnings still turn red. The images below use simulated sensor readings.
+
+![Sapphire Gauge, Forest Falls and Arc Current at different loads](gallery/clear-panel.png)
+
+- **601 Sapphire Gauge** uses a blue dial to show changes in load.
+- **602 Forest Falls** adds spray and foam at the foot of the waterfall. Try Signature optics with the inlet, realistic water and Ultra or Crystal Ultra enabled.
+- **610 Arc Current** sends a violet arc across the instruments. **615 Swiss Mechanical** uses gears and small moving markers.
+- **616 White Water** and **618 White Metal** show upload and download separately, even at low transfer rates. At zero traffic the highlights stop.
+
+![Swiss Mechanical, White Water and White Metal](gallery/clear-motion.png)
+
+Open **Sensors** to choose supported motherboard readings, fans and integrated graphics. The available channels depend on your hardware and drivers. Clear Panel can also show memory type, transfer speed and available capacity.
+
+**Water & Animation** offers **Original** plus nine coolant colours. Water can change colour with temperature. Metal and other materials keep their finish. Drive and network activity use effects that fit the material.
+
+![Liquid Mercury, Black Titanium and Hydro Inlet](gallery/clear-liquid.png)
+
+Search across collections as you type. Read and write rates use separate lines when space allows. Network colours follow the available link speed. Moon Landing restarts when selected and Crystal Harp has more natural water jets.
 
 ## Hardware Elite
 
@@ -112,7 +129,7 @@ Use the vertical sidebar on the left or right, or a compact horizontal bar on th
 
 ## Design Studio
 
-![Design selection with a preview of Quantum Cooling](gallery/settings-designs.png)
+![Clear Panel in Design Studio with Forest Falls selected](gallery/settings-designs.png)
 
 Hover over a card to preview movement. Select its heart to keep a favourite. Design Studio supports English and German. The sidebar labels stay in English.
 
@@ -128,7 +145,7 @@ Choose Black Titanium, Chrome or Black Diamond. Adjust text size, colours and te
 
 ![Water colour and animation controls](gallery/settings-water.png)
 
-Choose **Ice**, **Blue**, **Jade** or **Iris** under **Water & Animation**. The cold-water colour also applies to the core tubes. Warning colours remain independent.
+Choose **Original** or try Ice, Blue, Jade, Iris, Mercury, Emerald Green, Arctic Cyan, Deep Petrol or Ocean Teal. Temperature warnings remain independent of the selected colour.
 
 ## Missing readings
 

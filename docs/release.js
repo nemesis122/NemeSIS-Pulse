@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const repo = 'nemesis122/NemeSIS-Pulse';
-  const latest = 'https://github.com/' + repo + '/releases/latest';
+  const fallback = document.querySelector('[data-windows-zip]').href;
   const buttons = document.querySelectorAll('[data-windows-zip]');
   const tag = document.getElementById('release-tag');
 
@@ -38,7 +38,7 @@
         button.title = asset.name;
       }
     } catch {
-      // If GitHub is unavailable or rate-limited, leave the stable release page accessible.
+      // If GitHub is unavailable or rate-limited, keep the direct download for the version on this page.
     } finally {
       clearTimeout(timer);
     }
@@ -46,9 +46,9 @@
   function refresh() {
     if (pending || Date.now() - lastCheck < 300000) return;
     lastCheck = Date.now();
-    tag.textContent = '';
+    tag.textContent = ' v1.6.0';
     for (const button of buttons) {
-      button.href = latest;
+      button.href = fallback;
       button.removeAttribute('title');
     }
     pending = lookup().finally(() => { pending = null; });
