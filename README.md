@@ -1,14 +1,26 @@
 # NemeSIS Pulse
 
-**[Download Pulse 1.6.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.6.0/NemeSIS-Pulse-1.6.0-Windows-x64.zip)** · [Official website](https://nemesis122.github.io/NemeSIS-Pulse/) · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.6.0) · [Explore all 607 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs)
+**[Download Pulse 1.7.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.7.0/NemeSIS-Pulse-1.7.0-Windows-x64.zip)** · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.7.0) · [Website and gallery for 1.6.0](https://nemesis122.github.io/NemeSIS-Pulse/)
 
-Pulse shows CPU, GPU, memory, drive and network readings along any edge of your Windows desktop. Each glass instrument responds to sensor data. The numbers stay visible as the water moves.
+Pulse shows CPU, GPU, memory, drive and network readings along any edge of your Windows desktop. The instruments respond to changes in load and temperature.
 
-**607 designs in 20 collections** · Portable Windows x64 app · Free for personal, non-commercial use
+**625 designs in 20 collections** · Portable Windows x64 app · Free for personal, non-commercial use
 
-## New in 1.6.0
+## New in 1.7.0
 
-**Clear Panel** adds 18 designs, numbered **601–618**. Keep an eye on clocks, power, voltage and fan speeds while a waterfall, a needle or a mechanical movement responds to your PC. Readings start in white. The core tubes follow each design’s palette and warnings still turn red. The images below use simulated sensor readings.
+**Crystal Prestige** brings 28 new designs to Pulse. Find them in Design Studio under numbers **619–646**. Try **625 Silver Flow** for a brushed metal case with glass pipes, **628 Piston Blue** for a mechanical layout, or **644 Vault Ice** with the Original coolant colour for ice blue water. Under **Sensors**, switch on **Extra readings** to reveal more options for cores, the motherboard and integrated graphics. Available readings depend on the hardware and the layout.
+
+- New profiles start with **625 Silver Flow**, a **460 px** vertical sidebar and **Crystal Ultra**. Existing profiles keep their saved widths.
+- **508 hybrid layouts** keep animated processor instruments and use the lower panels for memory, drive and network readings. You can enable motherboard and integrated graphics readings in Sensors.
+- **Hardware Elite** uses glass readouts across all 42 layouts. The core tubes have been removed from this collection. In the All layout, motherboard readings and available supply voltages sit below the CPU, with integrated graphics below the GPU.
+- The 22 **Beyond Art** designs give the readings more space. The 206 **TwinPort** designs keep the processors side by side on vertical edges.
+- The ten standalone **Kinetic** designs (271–280) have been retired. Saved profiles using them open with Silver Flow and keep their other settings. Other design numbers remain unchanged.
+
+## Clear Panel
+
+The screenshots below show simulated readings from earlier releases. The website gallery still shows 1.6.0. Open Design Studio in 1.7.0 to browse all 625 designs.
+
+**Clear Panel** includes 18 designs, numbered **601–618**. Keep an eye on clocks, power, voltage and fan speeds while a waterfall, a needle or a mechanical movement responds to your PC. Readings start in white. The core tubes follow each design’s palette and warnings still turn red.
 
 ![Sapphire Gauge, Forest Falls and Arc Current at different loads](gallery/clear-panel.png)
 
@@ -29,7 +41,7 @@ Search across collections as you type. Read and write rates use separate lines w
 
 ## Hardware Elite
 
-Fourteen machines each have three layouts. **Original** puts detailed readings on the hardware, **Focus** highlights temperature and load, and **All** adds a sensor column and the available extra readings. For the full layout, place Pulse on the left or right. On the top and bottom edges, the readings sit beside a compact view of the machine.
+Fourteen machines each have three layouts. **Original** puts detailed readings on the hardware, **Focus** highlights temperature and load, and **All** integrates additional readings into the machine. For the full layout, place Pulse on the left or right. On the top and bottom edges, the readings sit beside a compact view of the machine.
 
 Search for **H11** to try **595–597 Quantum Cooling**. GPU load changes the water level in three glass chambers. Heat changes the coolant colour independently for the CPU and GPU. **H08 Twin Vortex** has two counter-rotating currents, and **H12 Liquid V12** has twelve moving pistons.
 
@@ -55,7 +67,7 @@ Choose **556 Monitor Classic**, **557 Monitor Precision** or **558 Monitor Twin*
 
 ## Earlier collections
 
-**Worlds** brings 25 animated scenes to the sidebar. Try 281 Golden Duet for a pair of gold figures, 283 V12 Black Edition for a working engine or 304 Mechanical Eagle for moving wings. Each scene has matching memory, drive and network instruments.
+**Worlds** brings 25 animated scenes to the sidebar. Try 281 Golden Duet for a pair of gold figures, 283 V12 Black Edition for a working engine or 304 Mechanical Eagle for moving wings. The lower panels show memory, drive and network readings.
 
 ![Worlds with simulated readings in Golden Duet, V12 Black Edition and Mechanical Eagle](gallery/worlds.png)
 
@@ -69,17 +81,11 @@ Choose **556 Monitor Classic**, **557 Monitor Precision** or **558 Monitor Twin*
 
 All images use simulated readings. Choose **Load test** in Design Studio to see how a design responds without putting your PC under load.
 
-## Elemental and Kinetic
+## Elemental
 
 Explore electric arcs in 235 Tesla Chamber and 239 High Voltage, or try 236 Plasma Sphere.
 
 ![235 Tesla Chamber, 236 Plasma Sphere and 239 High Voltage at three simulated loads](gallery/elemental.png)
-
-Watch the pins move in 271 Titanium Matrix, gold seams light up in 277 Black Kintsugi or jellyfish drift in 279 Glass Jellyfish.
-
-![279 Glass Jellyfish, 271 Titanium Matrix and 277 Black Kintsugi with simulated readings](gallery/kinetic.png)
-
-New profiles start with **Crystal Ultra** and **82 Classic Tank**.
 
 ## Crystal Hardware
 
@@ -115,7 +121,7 @@ Try **190 Pour Calibre** in Crystal Atelier for a pouring instrument, **137 Memo
 ### More favourites
 
 ![82 Classic Tank, 01 Blackwater and 97 Black Diamond Elite](gallery/glass.png)
-**82 Classic Tank** in Black Titanium remains the default. The water level follows processor load. Temperature controls its colour when temperature tinting is enabled.
+Try **82 Classic Tank** in Black Titanium. The water level follows processor load. Temperature controls its colour when temperature tinting is enabled.
 
 ![35 Fiber Matrix, 44 Moon Drop and 57 Liquid Gyroscope](gallery/motion.png)
 
@@ -125,7 +131,7 @@ Try **190 Pour Calibre** in Crystal Atelier for a pouring instrument, **137 Memo
 
 ![Pulse on the left, right, top and bottom edges](gallery/screen-positions.webp)
 
-Use the vertical sidebar on the left or right, or a compact horizontal bar on the top or bottom. The vertical width slider runs from 300 to 740 pixels in 10-pixel steps. New profiles start at 560 pixels. Existing profiles keep their saved widths.
+Use the vertical sidebar on the left or right, or a compact horizontal bar on the top or bottom. The vertical width slider runs from 300 to 740 pixels in 10-pixel steps. New profiles start at 460 pixels. Existing profiles keep their saved widths.
 
 ## Design Studio
 
