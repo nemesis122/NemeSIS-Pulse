@@ -8,16 +8,18 @@ const esc=e=>e.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&g
 const grid=$('#grid'),viewer=$('#viewer');
 let collection=-1, shown=12, found=catalog, current, sequence, level='cool';
 const search=$('#searchbox'),selector=$('#collection');
-selector.onchange=()=>{collection=Number(selector.value);search.value='';shown=12;refresh()};
-for(const group of [-1,19,...families.slice(0,19).keys()]){
+function selectCollection(group){collection=group;search.value='';shown=12;refresh()}
+selector.onchange=()=>selectCollection(Number(selector.value));
+// Keep the original shortcuts first, then show every remaining collection.
+const shortcuts=[-1,19,1,11,12,17,18];
+for(const group of new Set([...shortcuts,...families.keys()])){
   const total=group<0?catalog.length:catalog.filter(d=>d.group===group).length;
   selector.add(new Option((families[group]||'All collections')+' · '+total,group));
-  if(![-1,19,1,12,17,18,11].includes(group))continue;
   const button=document.createElement('button');
   button.dataset.group=group;
-  button.innerHTML=(families[group]||'All')+' <span>'+(group<0?catalog.length:catalog.filter(d=>d.group===group).length)+'</span>';
+  button.innerHTML=(families[group]||'All')+' <span>'+total+'</span>';
   button.setAttribute('aria-pressed',String(group===collection));
-  button.addEventListener('click',()=>{collection=group;search.value='';shown=12;refresh()});
+  button.addEventListener('click',()=>selectCollection(group));
   $('#filters').append(button);
 }
 function refresh(){
