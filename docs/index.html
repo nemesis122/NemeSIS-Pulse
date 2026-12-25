@@ -3,17 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NemeSIS Pulse — Liquid hardware monitoring for Windows</title>
-  <meta name="description" content="See your PC's load and temperature in a liquid sidebar. Explore 607 animated designs and download the portable NemeSIS Pulse app for Windows x64.">
+  <title>NemeSIS Pulse · Animated hardware monitoring for Windows</title>
+  <meta name="description" content="See your PC's load and temperature in a liquid sidebar. Explore 625 animated designs and download the portable NemeSIS Pulse app for Windows x64.">
   <meta name="theme-color" content="#03070b">
   <link rel="canonical" href="https://nemesis122.github.io/NemeSIS-Pulse/">
   <link rel="icon" href="art/logo.png">
   <link rel="preload" href="art/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="art/water.webp" as="image">
-  <link rel="stylesheet" href="style.css?v=160">
-  <script src="release.js?v=160" defer></script>
-  <script src="catalog.js?v=160" defer></script>
-  <script src="site.js?v=160" defer></script>
+  <link rel="preload" href="art/circuit.webp" as="image" media="(min-width:811px) and (min-height:540px)">
+  <link rel="stylesheet" href="style.css?v=170">
+  
+  <script src="catalog.js?v=170" defer></script>
+  <script src="site.js?v=170" defer></script>
 </head>
 <body id="top">
 <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -44,36 +44,81 @@
 </header>
 <main id="content">
  <section class="hero" aria-labelledby="headline">
+  <div class="macro" aria-hidden="true">
+  <svg viewBox="0 0 490 544" fill="none" stroke="none" class="board">
+    <image width="490" height="1091" href="art/circuit.webp" preserveAspectRatio="none" id="circuit"/>
+    <image width="490" height="1091" href="art/circuit.webp" preserveAspectRatio="none" id="heated-circuit"/>
+    <defs>
+      <linearGradient id="glass" x1=".1" y1="0" x2=".8" y2="1">
+        <stop stop-color="#15212b"/><stop offset=".45" stop-color="#070d12"/><stop offset="1" stop-color="#000408"/>
+      </linearGradient>
+      <g id="block">
+        <rect x="296" y="44" width="165" height="139" rx="6" fill="url(#glass)" stroke="#758593" stroke-width=".85"/>
+        <path d="M301 45H445L359 182H297V51Z" fill="#e0fdff" opacity=".036"/>
+        <path d="M306 68H451M306 144H451" stroke="#668997" stroke-opacity=".65" stroke-width=".6"/>
+      </g>
+    </defs>
+    <use href="#block"/>
+    <use href="#block" y="413"/>
+    <g fill="#eefaff" text-anchor="end" font-weight="640">
+      <g font-size="13" fill="#d4e5ee"><text x="306" y="61" fill="#56f1ff" text-anchor="start">CPU</text><text x="451" y="61">9800X3D</text></g>
+      <g font-size="32" letter-spacing="-.9"><text x="451" y="102" id="board-temp">54 °C</text><text x="451" y="138" id="board-load">31 %</text></g>
+      <g font-size="12.8"><text x="306" y="160" text-anchor="start" id="board-clock">4.82 GHz</text><text x="451" y="160" id="board-power">64 W</text>
+        <text x="306" y="176" text-anchor="start" id="board-fan">812 RPM</text><text x="451" y="176" id="board-volt">1.08 V</text></g>
+      <rect x="51" y="270" width="280" height="67" rx="7" fill="url(#glass)" stroke="#6e8a92" stroke-width=".8"/>
+      <g font-size="17"><text x="63" y="297" text-anchor="start">RAM</text><text x="266" y="297" id="board-ram">20.6 / 93.7 GB</text><text x="320" y="297" id="board-pct" fill="#62e6ff">22 %</text></g>
+      <g font-size="13" fill="#ccdfeb"><text x="63" y="323" text-anchor="start">DDR5</text><text x="320" y="323">6000 MT/s</text></g>
+      <g transform="translate(0 413)"><text x="306" y="61" font-size="13" text-anchor="start" fill="#56f1ff">GPU</text><text x="451" y="61" font-size="13">RX 9070 XT</text><text x="451" y="102" font-size="32" id="board-gpu">49 °C</text></g>
+    </g>
+  </svg>
+</div>
+
   <div class="wrap intro">
    <div class="copy">
-    <p class="eyebrow"><svg><use href="#wave"/></svg>NemeSIS Pulse 1.6.0</p>
+    <p class="eyebrow"><svg><use href="#wave"/></svg>NemeSIS Pulse 1.7.0</p>
     <h1 id="headline">Your hardware,<br><span>in motion.</span></h1>
-    <p class="lead">Watch a waterfall gather speed as your CPU gets busy. Keep temperatures, fan speeds and memory usage in view on your Windows desktop. Choose from 607 animated designs.</p>
+    <p class="lead">Watch temperatures, load and fan speeds change in real time. Choose from 625 animated sidebars for Windows.</p>
     <div class="actions">
-     <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.6.0/NemeSIS-Pulse-1.6.0-Windows-x64.zip"><svg><use href="#windows"/></svg>Download for Windows</a>
-     <button class="btn ghost" id="watch"><svg><use href="#play"/></svg>Watch demo</button>
+     <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.7.0/NemeSIS-Pulse-1.7.0-Windows-x64.zip"><svg><use href="#windows"/></svg>Download for Windows</a>
+     <a class="btn ghost" href="#designs"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Browse designs</a>
     </div>
     <div class="version"><a href="https://github.com/nemesis122/NemeSIS-Pulse/releases/latest">Release notes<span id="release-tag"></span></a><i></i>Windows x64<i></i>Free for personal use</div>
    </div>
    <div class="stage" aria-label="Animated Pulse sidebars with simulated readings">
-    <button class="panel p-left" data-id="601" aria-label="View Sapphire Gauge"><video muted playsinline loop preload="none" poster="screens/601-cool.webp?v=160" src="art/sapphire.mp4" aria-hidden="true"></video></button>
-    <button class="panel p-right" data-id="610" aria-label="View Arc Current"><video muted playsinline loop preload="none" poster="screens/610-cool.webp?v=160" src="art/arc.mp4" aria-hidden="true"></video></button>
-    <button class="panel p-middle" data-id="602" aria-label="View Forest Falls"><video muted playsinline loop preload="none" poster="screens/602-cool.webp?v=160" src="art/forest.mp4" aria-hidden="true"></video></button>
+    <button class="panel p-left" data-id="82" aria-label="View Classic Tank"><video muted playsinline loop preload="none" poster="screens/82-cool.webp" src="films/82-cycle.mp4" aria-hidden="true"></video></button>
+    <button class="panel p-right" data-id="628" aria-label="View Piston Blue"><video muted playsinline loop preload="none" poster="screens/628-cool.webp" src="films/628-cycle.mp4" aria-hidden="true"></video></button>
+    <button class="panel p-middle" data-id="625" aria-label="View Silver Flow"><video muted playsinline loop preload="none" poster="screens/625-cool.webp" src="films/625-cycle.mp4" aria-hidden="true"></video></button>
    </div>
   </div>
   <button id="motion" aria-label="Pause animations" class="iconbutton"><svg><use href="#pause"/></svg></button>
  </section>
+ <aside id="side-demo" aria-label="Sidebar preview" data-mode="cool">
+    <div class="keys"><div class="side-nav">
+     <button data-step="-1" aria-label="Previous design"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+     <div><div class="supra"><span id="side-num"></span> · <span id="side-group"></span></div><h3 id="side-name" aria-live="polite"></h3><span id="side-caption"></span></div>
+     <button data-step="1" aria-label="Next design"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+    <div id="side-mode" role="group" aria-label="Simulated load">
+     <button data-key="auto" aria-pressed="true" title="Cycle between cold and hot"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 0 1 15-6l3 3M21 3v5h-5M21 13a9 9 0 0 1-15 6l-3-3M3 21v-5h5"/></svg>Auto</button><button data-key="cool" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9 4l3 3 3-3M9 20l3-3 3 3M4 11l4-1-1-4M20 13l-4 1 1 4M4 13l4 1-1 4M20 11l-4-1 1-4"/></svg>Cold</button>
+     <button data-key="hot" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M13 2c1 6-5 7-4 12-2-1-2.7-2.7-2.7-4C1 18 8 22 12 22s8-3 8-8c0-5-3-9-7-12z"/><path d="M11 21c-3-3 2-5 2-8 4 5 2 8 0 8"/></svg>Hot</button>
+    </div>
+    <button id="side-zoom" aria-label="Open large preview"><img alt="" id="side-image" width="460" height="1380"><svg><use href="#max"/></svg></button>
+    <div class="play-row"><button type="button" data-motion aria-label="Pause preview"><svg><use href="#pause"/></svg><span>Pause</span></button></div>
+   </div></aside>
  <section class="gallery section" id="designs">
   <div class="wrap">
-   <div class="gallery-title">
-    <div><p class="kicker">607 designs <i></i> 20 collections</p><h2>Design gallery</h2></div>
-    <label class="search"><svg><use href="#search"/></svg><input type="search" id="searchbox" placeholder="Search designs" aria-label="Search designs by name, collection, number or code"></label>
+   <div class="browse"><div class="gallery-title">
+    <div><p class="kicker">625 designs <i></i> 20 collections</p><h2>Design gallery</h2></div>
+    <span id="count" aria-live="polite"></span>
    </div>
-   <p class="collection-note">New in 1.6.0 · <strong>Clear Panel</strong> pairs 18 animated designs with detailed readings. Try <strong>602 Forest Falls</strong>, <strong>610 Arc Current</strong> or <strong>615 Swiss Mechanical</strong>. Open a design to compare three simulated loads.</p>
-   <div class="filters" aria-label="Filter by design collection" role="group" id="filters"></div>
+   <p class="collection-note"><span class="on-wide">Choose a design to see it on the right.</span><span class="on-phone">Tap a design to open the full sidebar.</span> <strong>Auto</strong> heats up and cools down. Choose <strong>Cold</strong> or <strong>Hot</strong> to hold that load.</p>
+   <div class="tools"><label class="pick"><svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><select id="collection" aria-label="Design collection"></select></label><label class="search"><svg><use href="#search"/></svg><input type="search" id="searchbox" placeholder="Search designs" aria-label="Search designs by name, collection, number or code"></label></div>
+   <div class="filters" aria-label="Featured collections" role="group" id="filters"></div>
    <div id="grid"></div>
    <div id="empty" hidden><h3>No matching designs</h3><button class="btn ghost" id="reset">Reset filters</button></div>
-   <div class="more"><span id="count" aria-live="polite"></span><button class="btn ghost" id="more">Show more designs</button></div>
+   <div class="more"><button class="btn ghost" id="more">Show more designs</button></div>
+   </div>
+   
   </div>
  </section>
  <section class="section split" id="studio">
@@ -89,7 +134,7 @@
     </div>
     <p id="studio-text" class="note" aria-live="polite">Search across collections by name or number. Hover to see a design move, select the heart to save it or use Load test to simulate high temperatures.</p>
    </div>
-   <button class="enlarge" aria-label="Enlarge Design Studio screenshot"><img src="art/settings-designs.png?v=160" alt="The Pulse design gallery with a Forest Falls preview" loading="lazy"><span class="iconbutton"><svg><use href="#max"/></svg></span></button>
+   <button class="enlarge" aria-label="Enlarge Design Studio screenshot"><img src="art/settings-designs.png?v=170" alt="The Pulse design gallery with a Blackwater preview" loading="lazy"><span class="iconbutton"><svg><use href="#max"/></svg></span></button>
   </div>
  </section>
  <section class="section" id="layout">
@@ -114,7 +159,7 @@
     <li><h3>Start Pulse</h3><p>Open <strong>NemeSIS Pulse.exe</strong>. Select the sliders at the top of the sidebar to open Design Studio.</p></li>
     <li><h3>Choose your sensors</h3><p>Select your GPU, drives and network adapter under Sensors. Save your layout in Profiles.</p></li>
    </ol>
-   <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.6.0/NemeSIS-Pulse-1.6.0-Windows-x64.zip"><svg><use href="#windows"/></svg>Download for Windows</a>
+   <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.7.0/NemeSIS-Pulse-1.7.0-Windows-x64.zip"><svg><use href="#windows"/></svg>Download for Windows</a>
    <a class="release" href="https://github.com/nemesis122/NemeSIS-Pulse/releases/latest">Release notes &amp; checksum</a>
   </div>
  </section>
@@ -124,6 +169,7 @@
    <div>
     <details><summary>Is Pulse free?</summary><p>Yes, for private, non-commercial use. The <a href="https://github.com/nemesis122/NemeSIS-Pulse/blob/main/LICENSE">Personal Use License</a> covers the original application and designs. Share the official download link with friends.</p></details>
     <details><summary>Why do the fan and power panels differ between PCs?</summary><p>Pulse shows the sensors your hardware reports. In the Hardware collection, 226 Plus can show fan speeds and power supply voltages. 228 Fans shows fan speeds only. 227 Compact leaves both panels out. Turn off Essentials to see the extra panels.</p></details>
+    <details><summary>What changes between Cold and Hot?</summary><p>Each preview shows the same design running in Pulse with simulated sensor readings. Each new design starts in Auto and cycles from light to heavy load and back. Choose Cold or Hot to keep the current design at that load. The warning colours follow each design’s own rules.</p></details>
     <details><summary>What does Clear Panel show?</summary><p>Choose one of the 18 designs numbered 601–618. Each combines a moving instrument with white readings by default. Supported systems can also show motherboard sensors, extra fans, memory speed and integrated graphics. Open Sensors to adjust the assignments.</p></details>
     <details><summary>What do the water and colours mean?</summary><p>CPU and GPU load set the water level or the pace of the scene. Temperature changes the coolant colour. Memory responds to usage, drives to temperature and activity, and network tubes to download and upload rates. Choose Original to keep the colours of each design. Materials such as metal keep their finish when the readings turn red. The previews on this site use simulated readings.</p></details>
     <details><summary>Why are some readings missing?</summary><p>Sensor support varies by device. If Pulse reports restricted access, open System and choose Restart as admin. Some CPU sensors need the optional <a href="https://pawnio.eu/">PawnIO driver</a>. Pulse can verify the installer before asking for permission.</p></details>
@@ -138,17 +184,17 @@
 
 <dialog id="viewer" aria-labelledby="look-title">
  <div class="photo-content">
-  <img id="look" alt="" tabindex="0" role="button" aria-label="Enlarge sidebar preview">
+  <div id="viewer-film"><img id="look" alt="" tabindex="0" role="button" aria-label="Enlarge sidebar preview"></div>
   <div class="self">
    <button class="iconbutton x" aria-label="Close design"><svg><use href="#close"/></svg></button>
    <p id="family" class="kicker"></p><h2 id="look-title"></h2>
-   <p class="caption">Compare the same sidebar at three levels of activity.</p>
-   <div class="selectors" id="loads" role="group" aria-label="Simulated activity"><button data-key="cool" aria-pressed="true">Normal</button><button data-key="warm" aria-pressed="false">Busy</button><button data-key="hot" aria-pressed="false">Peak</button></div>
+   <p class="caption">Watch the load change automatically or hold it at Cold or Hot.</p>
+   <div class="selectors" id="loads" role="group" aria-label="Simulated activity"><button data-key="auto" aria-pressed="true">Auto</button><button data-key="cool" aria-pressed="false">Cold</button><button data-key="hot" aria-pressed="false">Hot</button></div>
    <p class="sample">Simulated readings</p>
-   <div class="change"><button id="prev">Previous</button><button id="next">Next</button></div>
+   <button type="button" data-motion aria-label="Pause preview"><svg><use href="#pause"/></svg><span>Pause</span></button><div class="change"><button id="prev">Previous</button><button id="next">Next</button></div>
   </div>
  </div>
 </dialog>
-<dialog id="movie" aria-label="Watch a load test in three designs"><div class="movie-title"><div><b>Pulse under load</b><span>15 seconds · Simulated readings</span></div><button class="iconbutton x" aria-label="Close video"><svg><use href="#close"/></svg></button></div><video id="demo" controls playsinline preload="none" src="art/pulse-160.mp4"></video></dialog>
-<dialog id="lightbox" aria-label="Full-size preview"><button class="iconbutton x" aria-label="Close preview"><svg><use href="#close"/></svg></button><img alt="" id="zoom"></dialog>
+
+<dialog id="lightbox" aria-label="Full-size preview"><button class="iconbutton x" aria-label="Close preview"><svg><use href="#close"/></svg></button><div id="zoom-film"><img alt="" id="zoom"></div><button type="button" data-motion aria-label="Pause preview"><svg><use href="#pause"/></svg><span>Pause</span></button></dialog>
 </body></html>
