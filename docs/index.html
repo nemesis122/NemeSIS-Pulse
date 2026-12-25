@@ -10,10 +10,10 @@
   <link rel="icon" href="art/logo.png">
   <link rel="preload" href="art/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="art/circuit.webp" as="image" media="(min-width:811px) and (min-height:540px)">
-  <link rel="stylesheet" href="style.css?v=170-collections">
+  <link rel="stylesheet" href="style.css?v=180-sensors">
   
-  <script src="catalog.js?v=170" defer></script>
-  <script src="site.js?v=170-collections" defer></script>
+  <script src="catalog.js?v=180" defer></script>
+  <script src="site.js?v=180-sensors" defer></script>
 </head>
 <body id="top">
 <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -75,11 +75,11 @@
 
   <div class="wrap intro">
    <div class="copy">
-    <p class="eyebrow"><svg><use href="#wave"/></svg>NemeSIS Pulse 1.7.0</p>
+    <p class="eyebrow"><svg><use href="#wave"/></svg>NemeSIS Pulse 1.8.0</p>
     <h1 id="headline">Your hardware,<br><span>in motion.</span></h1>
     <p class="lead">Watch temperatures, load and fan speeds change in real time. Choose from 625 animated sidebars for Windows.</p>
     <div class="actions">
-     <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.7.0/NemeSIS-Pulse-1.7.0-Windows-x64.zip"><svg><use href="#windows"/></svg>Download for Windows</a>
+     <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.8.0/NemeSIS-Pulse-1.8.0-Windows-x64.zip"><svg><use href="#windows"/></svg>Download for Windows</a>
      <a class="btn ghost" href="#designs"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Browse designs</a>
     </div>
     <div class="version"><a href="https://github.com/nemesis122/NemeSIS-Pulse/releases/latest">Release notes<span id="release-tag"></span></a><i></i>Windows x64<i></i>Free for personal use</div>
@@ -124,17 +124,18 @@
  <section class="section split" id="studio">
   <div class="wrap duo">
    <div class="details"><p class="kicker">Design Studio</p><h2>Make it yours.</h2>
-    <p class="blurb">Choose a design and save a profile for each setup. Under Appearance, switch on Glass scale to see 0, 50 and 100 on larger tanks and fine ticks on smaller ones.</p>
+    <p class="blurb">Pick the readings you want to see. Your profile remembers them when you switch between any of the 625 designs.</p>
     <div class="selectors" id="settings" role="group" aria-label="Explore Design Studio">
-     <button data-key="designs" aria-pressed="true">Designs</button>
-     <button data-key="sensors" aria-pressed="false">Sensors</button>
+     <button data-key="sensors" aria-pressed="true">Sensors</button>
+     <button data-key="cooling" aria-pressed="false">Other fans</button>
+     <button data-key="designs" aria-pressed="false">Designs</button>
      <button data-key="appearance" aria-pressed="false">Appearance</button>
      <button data-key="water" aria-pressed="false">Water &amp; Animation</button>
      <button data-key="layout" aria-pressed="false">Position &amp; Layout</button>
     </div>
-    <p id="studio-text" class="note" aria-live="polite">Search across collections by name or number. Hover to see a design move, select the heart to save it or use Load test to simulate high temperatures.</p>
+    <p id="studio-text" class="note" aria-live="polite">Keep the design’s own layout with Design default. Choose Custom to select individual readings, or All available to see everything your PC reports.</p>
    </div>
-   <button class="enlarge" aria-label="Enlarge Design Studio screenshot"><img src="art/settings-designs.png?v=170" alt="The Pulse design gallery with a Blackwater preview" loading="lazy"><span class="iconbutton"><svg><use href="#max"/></svg></span></button>
+   <button class="enlarge" aria-label="Enlarge Design Studio screenshot"><img src="art/settings-sensors.png?v=180" alt="Custom sensor selection and a Silver Flow preview with simulated readings" loading="lazy"><span class="iconbutton"><svg><use href="#max"/></svg></span></button>
   </div>
  </section>
  <section class="section" id="layout">
@@ -157,9 +158,9 @@
    <ol class="steps">
     <li><h3>Extract the ZIP</h3><p>Download the Windows x64 package and extract it into a writable folder. The .NET runtime is included.</p></li>
     <li><h3>Start Pulse</h3><p>Open <strong>NemeSIS Pulse.exe</strong>. Select the sliders at the top of the sidebar to open Design Studio.</p></li>
-    <li><h3>Choose your sensors</h3><p>Select your GPU, drives and network adapter under Sensors. Save your layout in Profiles.</p></li>
+    <li><h3>Choose your sensors</h3><p>In Sensors, choose your GPU, drives and network adapter. Select a readings mode and save your setup in Profiles.</p></li>
    </ol>
-   <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.7.0/NemeSIS-Pulse-1.7.0-Windows-x64.zip"><svg><use href="#windows"/></svg>Download for Windows</a>
+   <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.8.0/NemeSIS-Pulse-1.8.0-Windows-x64.zip"><svg><use href="#windows"/></svg>Download for Windows</a>
    <a class="release" href="https://github.com/nemesis122/NemeSIS-Pulse/releases/latest">Release notes &amp; checksum</a>
   </div>
  </section>
@@ -168,7 +169,8 @@
    <div><p class="kicker">FAQ</p><h2>Questions</h2></div>
    <div>
     <details><summary>Is Pulse free?</summary><p>Yes, for private, non-commercial use. The <a href="https://github.com/nemesis122/NemeSIS-Pulse/blob/main/LICENSE">Personal Use License</a> covers the original application and designs. Share the official download link with friends.</p></details>
-    <details><summary>Why do the fan and power panels differ between PCs?</summary><p>Pulse shows the sensors your hardware reports. In the Hardware collection, 226 Plus can show fan speeds and power supply voltages. 228 Fans shows fan speeds only. 227 Compact leaves both panels out. Turn off Essentials to see the extra panels.</p></details>
+    <details><summary>How do I see all readings in my design?</summary><p>Open Design Studio, choose Sensors and select All available. The square button switches between the full sensor panel and a split view with your design. Use the mouse wheel or the page arrows to see more readings. Select Custom to keep just the ones you want. Grey options are unavailable on your current setup.</p></details>
+    <details><summary>How do I show more fans?</summary><p>Under Sensors, use Other fans for the remaining fan speeds. You can assign SYS 1, SYS 2 and Pump separately. Pulse lists each assigned fan once. A reading of 0 RPM means the sensor reports zero speed. Available channels depend on your hardware and sensor source.</p></details>
     <details><summary>What changes between Cold and Hot?</summary><p>Each preview shows the same design running in Pulse with simulated sensor readings. Each new design starts in Auto and cycles from light to heavy load and back. Choose Cold or Hot to keep the current design at that load. The warning colours follow each design’s own rules.</p></details>
     <details><summary>What does Clear Panel show?</summary><p>Choose one of the 18 designs numbered 601–618. Each combines a moving instrument with white readings by default. Supported systems can also show motherboard sensors, extra fans, memory speed and integrated graphics. Open Sensors to adjust the assignments.</p></details>
     <details><summary>What do the water and colours mean?</summary><p>CPU and GPU load set the water level or the pace of the scene. Temperature changes the coolant colour. Memory responds to usage, drives to temperature and activity, and network tubes to download and upload rates. Choose Original to keep the colours of each design. Materials such as metal keep their finish when the readings turn red. The previews on this site use simulated readings.</p></details>

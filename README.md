@@ -1,14 +1,26 @@
 # NemeSIS Pulse
 
-**[Download Pulse 1.7.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.7.0/NemeSIS-Pulse-1.7.0-Windows-x64.zip)** · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.7.0) · [Website and gallery for 1.6.0](https://nemesis122.github.io/NemeSIS-Pulse/)
+**[Download Pulse 1.8.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.8.0/NemeSIS-Pulse-1.8.0-Windows-x64.zip)** · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.8.0) · [Website and animated gallery](https://nemesis122.github.io/NemeSIS-Pulse/)
 
 Pulse shows CPU, GPU, memory, drive and network readings along any edge of your Windows desktop. The instruments respond to changes in load and temperature.
 
 **625 designs in 20 collections** · Portable Windows x64 app · Free for personal, non-commercial use
 
-## New in 1.7.0
+## New in 1.8.0
 
-**Crystal Prestige** brings 28 new designs to Pulse. Find them in Design Studio under numbers **619–646**. Try **625 Silver Flow** for a brushed metal case with glass pipes, **628 Piston Blue** for a mechanical layout, or **644 Vault Ice** with the Original coolant colour for ice blue water. Under **Sensors**, switch on **Extra readings** to reveal more options for cores, the motherboard and integrated graphics. Available readings depend on the hardware and the layout.
+Open **Design Studio → Sensors** in any of the 625 designs. The controls stay in the same order, and your profile keeps your selection when you change designs.
+
+- **Design default** keeps the original instrument layout.
+- **Custom** lets you select individual readings or whole groups. Grey options are unavailable on your current setup.
+- **All available** shows the readings your PC provides. Use the square for split view, the arrow to fold the panel, and the wheel or page arrows to move between pages.
+
+**Other fans** shows additional fan speeds separately from CPU, GPU, SYS 1, SYS 2 and Pump. Each assigned fan appears once. A reported 0 RPM is a valid reading. Pulse can also read the memory type and configured transfer rate when the RAM widget is hidden.
+
+[Explore the new sensor controls](https://nemesis122.github.io/NemeSIS-Pulse/#studio)
+
+## Crystal Prestige and layouts
+
+**Crystal Prestige** includes 28 designs. Find them in Design Studio under numbers **619–646**. Try **625 Silver Flow** for a brushed metal case with glass pipes, **628 Piston Blue** for a mechanical layout, or **644 Vault Ice** with the Original coolant colour for ice blue water. Under **Sensors**, switch on **Extra readings** to reveal more options for cores, the motherboard and integrated graphics. Available readings depend on the hardware and the layout.
 
 - New profiles start with **625 Silver Flow**, a **460 px** vertical sidebar and **Crystal Ultra**. Existing profiles keep their saved widths.
 - **508 hybrid layouts** keep animated processor instruments and use the lower panels for memory, drive and network readings. You can enable motherboard and integrated graphics readings in Sensors.
@@ -18,7 +30,7 @@ Pulse shows CPU, GPU, memory, drive and network readings along any edge of your 
 
 ## Clear Panel
 
-The screenshots below show simulated readings from earlier releases. The website gallery still shows 1.6.0. Open Design Studio in 1.7.0 to browse all 625 designs.
+The screenshots use simulated readings. Explore [all 625 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs) in the gallery and switch between Cold and Hot.
 
 **Clear Panel** includes 18 designs, numbered **601–618**. Keep an eye on clocks, power, voltage and fan speeds while a waterfall, a needle or a mechanical movement responds to your PC. Readings start in white. The core tubes follow each design’s palette and warnings still turn red.
 
@@ -100,7 +112,7 @@ Choose **Designs → Hardware** and search for a number. These screenshots show 
 | 227 Crystal Hardware Compact | More room for CPU, GPU, memory, storage and network panels |
 | 228 Crystal Hardware Fans | The instrument layout with fan speeds and no separate power supply panel |
 
-The extra panels appear when sensors report values and Essentials is off. Supported systems can show up to two case fans, GPU and CPU fans, and the +12 V, +5 V and +3.3 V rails. Both network directions use your accent colour. Each can turn red independently.
+The extra panels appear when sensors report values and Essentials is off. Use the sensor panel for additional fans and the +12 V, +5 V and +3.3 V rails when available. Both network directions use your accent colour. Each can turn red independently.
 
 ## Getting started
 
@@ -135,21 +147,23 @@ Use the vertical sidebar on the left or right, or a compact horizontal bar on th
 
 ## Design Studio
 
-![Clear Panel in Design Studio with Forest Falls selected](gallery/settings-designs.png)
+![All 625 designs in Design Studio with Blackwater selected](docs/art/settings-designs.png)
 
 Hover over a card to preview movement. Select its heart to keep a favourite. Design Studio supports English and German. The sidebar labels stay in English.
 
-![Screen edge, size and reserved space](gallery/settings-layout.png)
+![Screen edge, size and reserved space](docs/art/settings-layout.png)
 
-![Sensor selection and reading options](gallery/settings-sensors.png)
+![Sensor selection and reading options](docs/art/settings-sensors.png)
 
-In **Sensors**, choose the hardware to monitor. Switch hardware names, the second reading line and fan speeds on or off. CPU and GPU fan readings require a supported RPM sensor.
+In **Sensors**, choose the hardware to monitor. Switch hardware names, the second reading line and fan speeds on or off. In Crystal Prestige, enable **Extra readings** and **Mainboard** to show supported board readings inside the case.
 
-![Metal, glass and text settings](gallery/settings-appearance.png)
+![Other fans and the Carbon Mist motherboard display](docs/art/settings-cooling.png)
+
+![Metal, glass and text settings](docs/art/settings-appearance.png)
 
 Choose Black Titanium, Chrome or Black Diamond. Adjust text size, colours and temperature units. Side pipes and the moving light streak can be toggled separately.
 
-![Water colour and animation controls](gallery/settings-water.png)
+![Water colour and animation controls](docs/art/settings-water.png)
 
 Choose **Original** or try Ice, Blue, Jade, Iris, Mercury, Emerald Green, Arctic Cyan, Deep Petrol or Ocean Teal. Temperature warnings remain independent of the selected colour.
 

@@ -300,15 +300,16 @@ toggles('#side-mode',temp);
 refresh();
 
 const copy={
-  designs:$('#studio-text').textContent,
-  sensors:'Choose your devices and fan sensors. In Clear Panel, assign the available motherboard and fan readings or hide channels you do not need.',
+  sensors:$('#studio-text').textContent,
+  designs:'Search across collections by name or number. Hover to see a design move, select the heart to save it or use Load test to simulate high temperatures.',
+  cooling:'Turn on Other fans to see additional fan speeds. SYS 1, SYS 2 and Pump have separate controls. Carbon Mist shows them inside the case, above the CPU.',
   water:'Choose Original or one of nine coolant colours. Try the Signature effect on Forest Falls with Crystal Ultra, realistic water and the inlet enabled.',
   appearance:'Glass scale is on by default. Turn it off for clear glass. Choose Black Titanium, Chrome or Black Diamond and adjust the readings.',
   layout:'Set the vertical width from 300 to 740 pixels. New profiles start at 460 pixels. Choose a monitor and dock Pulse to any edge.'
 };
 toggles('#settings',(k,b)=>{
   $('#studio-text').textContent=copy[k];
-  const img=$('#studio .enlarge img');img.src='art/settings-'+k+'.png?v=170';img.alt='Pulse Design Studio, '+b.textContent;
+  const img=$('#studio .enlarge img');img.src='art/settings-'+k+'.png?v=180';img.alt='Pulse Design Studio, '+b.textContent;
 });
 toggles('#edges',k=>{
   const img=$('.monitor img');img.src='art/'+k+'.webp';img.alt='Classic Tank on the '+k+' edge of the monitor';
