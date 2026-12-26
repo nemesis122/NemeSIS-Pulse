@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NemeSIS Pulse · Animated hardware monitoring for Windows</title>
-  <meta name="description" content="See your PC's load and temperature in a liquid sidebar. Explore 625 animated designs and download the portable NemeSIS Pulse app for Windows x64.">
+  <meta name="description" content="See your PC's load and temperature in a liquid sidebar. Explore 715 animated designs and download the portable NemeSIS Pulse app for Windows x64.">
   <meta name="theme-color" content="#03070b">
   <link rel="canonical" href="https://nemesis122.github.io/NemeSIS-Pulse/">
   <link rel="icon" href="art/logo.png">
   <link rel="preload" href="art/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="art/circuit.webp" as="image" media="(min-width:811px) and (min-height:540px)">
-  <link rel="stylesheet" href="style.css?v=180-sensors">
+  <link rel="stylesheet" href="style.css?v=190">
   
-  <script src="catalog.js?v=180" defer></script>
-  <script src="site.js?v=180-sensors" defer></script>
+  <script src="catalog.js?v=190" defer></script>
+  <script src="site.js?v=190" defer></script>
 </head>
 <body id="top">
 <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -75,19 +75,19 @@
 
   <div class="wrap intro">
    <div class="copy">
-    <p class="eyebrow"><svg><use href="#wave"/></svg>NemeSIS Pulse 1.8.0</p>
+    <p class="eyebrow"><svg><use href="#wave"/></svg>NemeSIS Pulse 1.9.0</p>
     <h1 id="headline">Your hardware,<br><span>in motion.</span></h1>
-    <p class="lead">Watch temperatures, load and fan speeds change in real time. Choose from 625 animated sidebars for Windows.</p>
+    <p class="lead">Watch temperatures, load and fan speeds change in real time. Choose from 715 animated sidebars for Windows.</p>
     <div class="actions">
-     <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.8.0/NemeSIS-Pulse-1.8.0-Windows-x64.zip"><svg><use href="#windows"/></svg>Download for Windows</a>
+     <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.9.0/NemeSIS-Pulse-1.9.0-Windows-x64.zip"><svg><use href="#windows"/></svg>Download for Windows</a>
      <a class="btn ghost" href="#designs"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Browse designs</a>
     </div>
     <div class="version"><a href="https://github.com/nemesis122/NemeSIS-Pulse/releases/latest">Release notes<span id="release-tag"></span></a><i></i>Windows x64<i></i>Free for personal use</div>
    </div>
    <div class="stage" aria-label="Animated Pulse sidebars with simulated readings">
-    <button class="panel p-left" data-id="82" aria-label="View Classic Tank"><video muted playsinline loop preload="none" poster="screens/82-cool.webp" src="films/82-cycle.mp4" aria-hidden="true"></video></button>
-    <button class="panel p-right" data-id="628" aria-label="View Piston Blue"><video muted playsinline loop preload="none" poster="screens/628-cool.webp" src="films/628-cycle.mp4" aria-hidden="true"></video></button>
-    <button class="panel p-middle" data-id="625" aria-label="View Silver Flow"><video muted playsinline loop preload="none" poster="screens/625-cool.webp" src="films/625-cycle.mp4" aria-hidden="true"></video></button>
+    <button class="panel p-left" data-id="82" aria-label="View Classic Tank"><video muted playsinline loop preload="none" poster="screens/82-cool.webp?v=190" src="films/82-cycle.mp4?v=190" aria-hidden="true"></video></button>
+    <button class="panel p-right" data-id="628" aria-label="View Piston Blue"><video muted playsinline loop preload="none" poster="screens/628-cool.webp?v=190" src="films/628-cycle.mp4?v=190" aria-hidden="true"></video></button>
+    <button class="panel p-middle" data-id="625" aria-label="View Silver Flow"><video muted playsinline loop preload="none" poster="screens/625-cool.webp?v=190" src="films/625-cycle.mp4?v=190" aria-hidden="true"></video></button>
    </div>
   </div>
   <button id="motion" aria-label="Pause animations" class="iconbutton"><svg><use href="#pause"/></svg></button>
@@ -108,7 +108,7 @@
  <section class="gallery section" id="designs">
   <div class="wrap">
    <div class="browse"><div class="gallery-title">
-    <div><p class="kicker">625 designs <i></i> 20 collections</p><h2>Design gallery</h2></div>
+    <div><p class="kicker">715 designs <i></i> 24 collections</p><h2>Design gallery</h2></div>
     <span id="count" aria-live="polite"></span>
    </div>
    <p class="collection-note"><span class="on-wide">Choose a design to see it on the right.</span><span class="on-phone">Tap a design to open the full sidebar.</span> <strong>Auto</strong> heats up and cools down. Choose <strong>Cold</strong> or <strong>Hot</strong> to hold that load.</p>
@@ -124,7 +124,7 @@
  <section class="section split" id="studio">
   <div class="wrap duo">
    <div class="details"><p class="kicker">Design Studio</p><h2>Make it yours.</h2>
-    <p class="blurb">Pick the readings you want to see. Your profile remembers them when you switch between any of the 625 designs.</p>
+    <p class="blurb">Pick the readings you want to see. Your profile remembers them when you switch between any of the 715 designs.</p>
     <div class="selectors" id="settings" role="group" aria-label="Explore Design Studio">
      <button data-key="sensors" aria-pressed="true">Sensors</button>
      <button data-key="cooling" aria-pressed="false">Other fans</button>
@@ -135,7 +135,7 @@
     </div>
     <p id="studio-text" class="note" aria-live="polite">Keep the design’s own layout with Design default. Choose Custom to select individual readings, or All available to see everything your PC reports.</p>
    </div>
-   <button class="enlarge" aria-label="Enlarge Design Studio screenshot"><img src="art/settings-sensors.png?v=180" alt="Custom sensor selection and a Silver Flow preview with simulated readings" loading="lazy"><span class="iconbutton"><svg><use href="#max"/></svg></span></button>
+   <button class="enlarge" aria-label="Enlarge Design Studio screenshot"><img src="art/settings-sensors.png?v=190" alt="Custom sensor selection and a Silver Flow preview with simulated readings" loading="lazy"><span class="iconbutton"><svg><use href="#max"/></svg></span></button>
   </div>
  </section>
  <section class="section" id="layout">
@@ -160,7 +160,7 @@
     <li><h3>Start Pulse</h3><p>Open <strong>NemeSIS Pulse.exe</strong>. Select the sliders at the top of the sidebar to open Design Studio.</p></li>
     <li><h3>Choose your sensors</h3><p>In Sensors, choose your GPU, drives and network adapter. Select a readings mode and save your setup in Profiles.</p></li>
    </ol>
-   <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.8.0/NemeSIS-Pulse-1.8.0-Windows-x64.zip"><svg><use href="#windows"/></svg>Download for Windows</a>
+   <a class="btn main" data-windows-zip href="https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.9.0/NemeSIS-Pulse-1.9.0-Windows-x64.zip"><svg><use href="#windows"/></svg>Download for Windows</a>
    <a class="release" href="https://github.com/nemesis122/NemeSIS-Pulse/releases/latest">Release notes &amp; checksum</a>
   </div>
  </section>

@@ -1,7 +1,7 @@
 'use strict';
 const $=q=>document.querySelector(q);
 const $$=q=>[...document.querySelectorAll(q)];
-const families=['Pulse','Crystal','Crystal Motion','Crystal Mechanics','Hardware','Crystal Signature','Crystal Instruments','Water Lab','Crystal Atelier','Pulse Elements','Elemental','Worlds','TwinPort','Crystal Classic','Titanium Series','Beyond Art','Beyond Monitor','Hardware Elite','Clear Panel','Crystal Prestige'];
+const families=['Pulse','Crystal','Crystal Motion','Crystal Mechanics','Hardware','Crystal Signature','Crystal Instruments','Water Lab','Crystal Atelier','Pulse Elements','Elemental','Worlds','TwinPort','Crystal Classic','Titanium Series','Beyond Art','Beyond Monitor','Hardware Elite','Clear Panel','Crystal Prestige','Precision','Hardware Prestige','Manufaktur','Blackline'];
 const code=d=>d.code||(d.group===12?'T'+pad(d.no-305):d.group===13?'CC'+pad(d.no-511):'');
 const pad=value=>String(value).padStart(2,'0');
 const esc=e=>e.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -10,8 +10,8 @@ let collection=-1, shown=12, found=catalog, current, sequence, level='cool';
 const search=$('#searchbox'),selector=$('#collection');
 function selectCollection(group){collection=group;search.value='';shown=12;refresh()}
 selector.onchange=()=>selectCollection(Number(selector.value));
-// Keep the original shortcuts first, then show every remaining collection.
-const shortcuts=[-1,19,1,11,12,17,18];
+// Put the featured collections first, then show every remaining collection.
+const shortcuts=[-1,23,21,20,22,19,17,11,12,1,18];
 for(const group of new Set([...shortcuts,...families.keys()])){
   const total=group<0?catalog.length:catalog.filter(d=>d.group===group).length;
   selector.add(new Option((families[group]||'All collections')+' · '+total,group));
@@ -27,7 +27,7 @@ function refresh(){
   const q=search.value.trim().toLowerCase().replace(/^#/,'');
   found=catalog.filter(d=>(collection<0||d.group===collection)&&(!q||(/^\d+$/.test(q)?d.no===Number(q):code(d).toLowerCase()===q||(d.study&&q==='p'+pad(d.study))||(d.group===17&&d.code.slice(0,-1).replace(/-$/,'').toLowerCase()===q)||[d.name,families[d.group]].some(s=>s.toLowerCase().includes(q)))));
   $$('#filters button').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.group)===collection)));
-  grid.innerHTML=found.slice(0,shown).map(d=>`<button class="tile" data-id="${d.no}" aria-label="View ${pad(d.no)} ${esc(d.name)}"><img loading="lazy" src="screens/${d.no}-mini.webp" alt=""><span class="cardline"><small>${pad(d.no)}</small>${esc(d.name)}</span></button>`).join('');
+  grid.innerHTML=found.slice(0,shown).map(d=>`<button class="tile" data-id="${d.no}" aria-label="View ${pad(d.no)} ${esc(d.name)}"><img loading="lazy" src="screens/${d.no}-mini.webp?v=190" alt=""><span class="cardline"><small>${pad(d.no)}</small>${esc(d.name)}</span></button>`).join('');
   $('#count').textContent=found.length===catalog.length?'':found.length+' '+(found.length===1?'design':'designs');
   $('#empty').hidden=!!found.length;
   alignSide();
@@ -81,7 +81,7 @@ $$('dialog').forEach(dlg=>{
   dlg.addEventListener('close',()=>{sync()});
 });
 
-const screenUrl=(no,phase)=>'screens/'+no+'-'+phase+'.webp';
+const screenUrl=(no,phase)=>'screens/'+no+'-'+phase+'.webp?v=190';
 const desktop=matchMedia('(min-width: 811px) and (min-height: 540px)');
 const pane=$('#side-demo'),picture=$('#side-image'),notice=$('#side-caption');
 let selected=catalog.find(d=>d.no===625), generation=0;
@@ -115,7 +115,7 @@ function syncFilm(){
  if(stopped||blocked){clip.pause();return}
  if(!clip.hasAttribute('src')){
   clip.poster=screenUrl(selected.no,level);
-  clip.src='films/'+key+'.mp4';
+  clip.src='films/'+key+'.mp4?v=190';
  }
  if(clip.paused){
    const turn=++pending;
@@ -303,16 +303,16 @@ const copy={
   sensors:$('#studio-text').textContent,
   designs:'Search across collections by name or number. Hover to see a design move, select the heart to save it or use Load test to simulate high temperatures.',
   cooling:'Turn on Other fans to see additional fan speeds. SYS 1, SYS 2 and Pump have separate controls. Carbon Mist shows them inside the case, above the CPU.',
-  water:'Choose Original or one of nine coolant colours. Try the Signature effect on Forest Falls with Crystal Ultra, realistic water and the inlet enabled.',
+  water:'Choose Original or one of nine coolant colours. Turn on Network pulses to see traffic in the download and upload indicators on Sapphire Socket.',
   appearance:'Glass scale is on by default. Turn it off for clear glass. Choose Black Titanium, Chrome or Black Diamond and adjust the readings.',
   layout:'Set the vertical width from 300 to 740 pixels. New profiles start at 460 pixels. Choose a monitor and dock Pulse to any edge.'
 };
 toggles('#settings',(k,b)=>{
   $('#studio-text').textContent=copy[k];
-  const img=$('#studio .enlarge img');img.src='art/settings-'+k+'.png?v=180';img.alt='Pulse Design Studio, '+b.textContent;
+  const img=$('#studio .enlarge img');img.src='art/settings-'+k+'.png?v=190';img.alt='Pulse Design Studio, '+b.textContent;
 });
 toggles('#edges',k=>{
-  const img=$('.monitor img');img.src='art/'+k+'.webp';img.alt='Classic Tank on the '+k+' edge of the monitor';
+  const img=$('.monitor img');img.src='art/'+k+'.webp?v=190';img.alt='Classic Tank on the '+k+' edge of the monitor';
 });
 function enlarge(img){
   $('#lightbox').classList.toggle('animated',img.id==='look');

@@ -275,7 +275,8 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(12px)}
 .pick select{appearance:none;outline:0;position:absolute;inset:0;cursor:pointer;color:#f1f8fd;border:none;background:none;width:100%;padding:0 32px 0 43px;font:550 .93rem Inter,system-ui,sans-serif}
 .pick select option{color:#f1f8fd;background:#0c151d}
 /* Size the collection grid to the space left by the live sidebar. */
-#designs .filters{display:grid;grid-template-columns:repeat(7,auto);gap:8px;align-items:stretch}
+#designs .filters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;align-items:stretch}
+@container (min-width:41.01rem){#designs .filters button:first-child{grid-column:1/-1}}
 #designs .filters button{
  min-width:0;min-height:40px;gap:7px;padding:7px 10px;border-radius:10px;
  font-weight:550;font-size:clamp(.83rem,1.12cqi,.96rem);line-height:1.25;text-wrap:balance
@@ -288,16 +289,16 @@ dialog::backdrop{background:#000c;backdrop-filter:blur(12px)}
 }
 @container (max-width:47rem){
  #designs .filters{grid-template-columns:repeat(5,minmax(0,1fr))}
- #designs .filters button:first-child{grid-column:1/-1}
+ #designs .filters button:first-child{grid-column:auto}
 }
 @container (max-width:41rem){
  #designs .filters{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #designs .filters button:first-child{grid-column:1/-1}
 }
 @container (max-width:32.5rem){
  #designs .filters{grid-template-columns:repeat(3,minmax(0,1fr))}
  #designs .filters button{padding-inline:3px;gap:3px}
- #designs .filters button:first-child{grid-column:auto}
-}
+ }
 @container (max-width:20rem){
  #designs .filters{grid-template-columns:repeat(2,minmax(0,1fr))}
  #designs .filters button:first-child{grid-column:1/-1}

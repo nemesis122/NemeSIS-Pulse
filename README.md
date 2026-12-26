@@ -1,14 +1,34 @@
 # NemeSIS Pulse
 
-**[Download Pulse 1.8.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.8.0/NemeSIS-Pulse-1.8.0-Windows-x64.zip)** · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.8.0) · [Website and animated gallery](https://nemesis122.github.io/NemeSIS-Pulse/)
+**[Download Pulse 1.9.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.9.0/NemeSIS-Pulse-1.9.0-Windows-x64.zip)** · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.9.0) · [Website and animated gallery](https://nemesis122.github.io/NemeSIS-Pulse/)
 
 Pulse shows CPU, GPU, memory, drive and network readings along any edge of your Windows desktop. The instruments respond to changes in load and temperature.
 
-**625 designs in 20 collections** · Portable Windows x64 app · Free for personal, non-commercial use
+**715 designs in 24 collections** · Portable Windows x64 app · Free for personal, non-commercial use
 
-## New in 1.8.0
+## New in 1.9.0
 
-Open **Design Studio → Sensors** in any of the 625 designs. The controls stay in the same order, and your profile keeps your selection when you change designs.
+Explore **90 new designs** in the [animated gallery](https://nemesis122.github.io/NemeSIS-Pulse/#designs). Pick **Auto** for a full heating and cooling cycle, or hold **Cold** or **Hot** to compare details. The gallery uses simulated readings.
+
+| Collection | Designs | Try these in Design Studio |
+| --- | ---: | --- |
+| Precision | 30 | 648 Swiss Watch and 667 Golden Koi |
+| Hardware Prestige | 20 | 678 Royal Mainboard and 681 Glacier Twin |
+| Manufaktur | 20 | 709 Gold Foundry and 713 Ice Return |
+| Blackline | 20 | 718 Sapphire Socket and 734 Obsidian Gold |
+
+In **Design Studio → Water & Animation**, **Fibre optics** controls the network lines. **Network pulses** lights up each direction as data moves. **Drive activity pulses** follows disk reads and writes. Enable **Animation** for motion. Try Sapphire Socket and switch off one effect at a time to see the difference.
+
+<p align="center">
+  <img width="22%" alt="Swiss Watch" src="docs/screens/648-cool.webp">
+  <img width="22%" alt="Royal Mainboard" src="docs/screens/678-cool.webp">
+  <img width="22%" alt="Gold Foundry" src="docs/screens/709-cool.webp">
+  <img width="22%" alt="Sapphire Socket under load" src="docs/screens/718-hot.webp">
+</p>
+
+## Choose your readings
+
+Open **Design Studio → Sensors** in any of the 715 designs. The controls stay in the same order, and your profile keeps your selection when you change designs.
 
 - **Design default** keeps the original instrument layout.
 - **Custom** lets you select individual readings or whole groups. Grey options are unavailable on your current setup.
@@ -16,7 +36,7 @@ Open **Design Studio → Sensors** in any of the 625 designs. The controls stay 
 
 **Other fans** shows additional fan speeds separately from CPU, GPU, SYS 1, SYS 2 and Pump. Each assigned fan appears once. A reported 0 RPM is a valid reading. Pulse can also read the memory type and configured transfer rate when the RAM widget is hidden.
 
-[Explore the new sensor controls](https://nemesis122.github.io/NemeSIS-Pulse/#studio)
+[Explore the sensor controls](https://nemesis122.github.io/NemeSIS-Pulse/#studio)
 
 ## Crystal Prestige and layouts
 
@@ -30,7 +50,7 @@ Open **Design Studio → Sensors** in any of the 625 designs. The controls stay 
 
 ## Clear Panel
 
-The screenshots use simulated readings. Explore [all 625 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs) in the gallery and switch between Cold and Hot.
+The screenshots use simulated readings. Explore [all 715 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs) in the gallery and switch between Cold and Hot.
 
 **Clear Panel** includes 18 designs, numbered **601–618**. Keep an eye on clocks, power, voltage and fan speeds while a waterfall, a needle or a mechanical movement responds to your PC. Readings start in white. The core tubes follow each design’s palette and warnings still turn red.
 
@@ -147,7 +167,7 @@ Use the vertical sidebar on the left or right, or a compact horizontal bar on th
 
 ## Design Studio
 
-![All 625 designs in Design Studio with Blackwater selected](docs/art/settings-designs.png)
+![All 715 designs in Design Studio with Blackwater selected](docs/art/settings-designs.png)
 
 Hover over a card to preview movement. Select its heart to keep a favourite. Design Studio supports English and German. The sidebar labels stay in English.
 
