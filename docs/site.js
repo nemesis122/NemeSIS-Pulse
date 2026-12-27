@@ -81,7 +81,8 @@ $$('dialog').forEach(dlg=>{
   dlg.addEventListener('close',()=>{sync()});
 });
 
-const screenUrl=(no,phase)=>'screens/'+no+'-'+phase+'.webp?v=190';
+const previewVersion='190-io2';
+const screenUrl=(no,phase)=>'screens/'+no+'-'+phase+'.webp?v='+previewVersion;
 const desktop=matchMedia('(min-width: 811px) and (min-height: 540px)');
 const pane=$('#side-demo'),picture=$('#side-image'),notice=$('#side-caption');
 let selected=catalog.find(d=>d.no===625), generation=0;
@@ -115,7 +116,7 @@ function syncFilm(){
  if(stopped||blocked){clip.pause();return}
  if(!clip.hasAttribute('src')){
   clip.poster=screenUrl(selected.no,level);
-  clip.src='films/'+key+'.mp4?v=190';
+  clip.src='films/'+key+'.mp4?v='+previewVersion;
  }
  if(clip.paused){
    const turn=++pending;
