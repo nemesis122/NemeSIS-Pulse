@@ -1,34 +1,41 @@
 # NemeSIS Pulse
 
-**[Download Pulse 1.9.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v1.9.0/NemeSIS-Pulse-1.9.0-Windows-x64.zip)** · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v1.9.0) · [Website and animated gallery](https://nemesis122.github.io/NemeSIS-Pulse/)
+**[Download Pulse 2.0.0 for Windows x64](https://github.com/nemesis122/NemeSIS-Pulse/releases/download/v2.0.0/NemeSIS-Pulse-2.0.0-Windows-x64.zip)** · [Release notes and checksum](https://github.com/nemesis122/NemeSIS-Pulse/releases/tag/v2.0.0) · [Website and animated gallery](https://nemesis122.github.io/NemeSIS-Pulse/)
 
 Pulse shows CPU, GPU, memory, drive and network readings along any edge of your Windows desktop. The instruments respond to changes in load and temperature.
 
-**715 designs in 24 collections** · Portable Windows x64 app · Free for personal, non-commercial use
+**895 designs in 28 collections** · Portable Windows x64 app · Free for personal, non-commercial use
 
-## New in 1.9.0
+## New in 2.0.0
 
-Explore **90 new designs** in the [animated gallery](https://nemesis122.github.io/NemeSIS-Pulse/#designs). Pick **Auto** for a full heating and cooling cycle, or hold **Cold** or **Hot** to compare details. The gallery uses simulated readings.
+Try [180 new designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs). Select **Auto** for a complete heating and cooling cycle, or compare **Cold** and **Hot**. The gallery uses simulated readings.
 
-| Collection | Designs | Try these in Design Studio |
+| Collection | Added | Try in Design Studio |
 | --- | ---: | --- |
-| Precision | 30 | 648 Swiss Watch and 667 Golden Koi |
-| Hardware Prestige | 20 | 678 Royal Mainboard and 681 Glacier Twin |
-| Manufaktur | 20 | 709 Gold Foundry and 713 Ice Return |
-| Blackline | 20 | 718 Sapphire Socket and 734 Obsidian Gold |
-
-In **Design Studio → Water & Animation**, **Fibre optics** controls the network lines. **Network pulses** lights up each direction as data moves. **Drive activity pulses** follows disk reads and writes. Enable **Animation** for motion. Try Sapphire Socket and switch off one effect at a time to see the difference.
+| Blackline | 10 | 716 Tidal Crown and 725 Leviathan |
+| Atelier 50 | 50 | 726 Umbra X and 775 Fjord |
+| Liquid Prestige | 60 | 776 Deep Current and 807 Glacier Spine |
+| Analog Prestige | 20 | 836 Royal Gold and 841 Grand Maestro |
+| Instrument Collection | 40 | 858 Lift Sixteen and 895 Oscilloscope |
 
 <p align="center">
-  <img width="22%" alt="Swiss Watch" src="docs/screens/648-cool.webp">
-  <img width="22%" alt="Royal Mainboard" src="docs/screens/678-cool.webp">
-  <img width="22%" alt="Gold Foundry" src="docs/screens/709-cool.webp">
-  <img width="22%" alt="Sapphire Socket under load" src="docs/screens/718-hot.webp">
+  <img width="23%" alt="Obsidian Vault" src="docs/screens/761-cool.webp">
+  <img width="23%" alt="Deep Current" src="docs/screens/776-cool.webp">
+  <img width="23%" alt="Royal Gold" src="docs/screens/836-cool.webp">
+  <img width="23%" alt="Lift Sixteen" src="docs/screens/858-cool.webp">
 </p>
+
+Profiles now include **Export** and **Import**. The catalogue runs from **1 to 895** without gaps. If you are moving from 1.9.0, [read the upgrade steps](#getting-started) before extracting the download.
+
+The 20 Hardware Prestige designs have heavier instrument frames and updated coolant animation. On 137 Memory · Ferro, 138 Hydro · Ferro and 139 Plasma · Ferro, the glass highlight follows the peaks of the liquid. When you leave Load test, the affected instruments resume their previous motion and peak markers keep the real readings.
+
+Try **697 Sapphire Socket** in Blackline. In **Water & Animation**, adjust fibre optics, network pulses and drive activity separately.
+
+[Previous release and original 1.9.0 gallery notes](https://github.com/nemesis122/NemeSIS-Pulse/blob/8435c7e2f62ae5ae604f68c53df814e303f549a1/README.md)
 
 ## Choose your readings
 
-Open **Design Studio → Sensors** in any of the 715 designs. The controls stay in the same order, and your profile keeps your selection when you change designs.
+Open **Design Studio → Sensors** in any of the 895 designs. The controls stay in the same order, and your profile keeps your selection when you change designs.
 
 - **Design default** keeps the original instrument layout.
 - **Custom** lets you select individual readings or whole groups. Grey options are unavailable on your current setup.
@@ -40,26 +47,26 @@ Open **Design Studio → Sensors** in any of the 715 designs. The controls stay 
 
 ## Crystal Prestige and layouts
 
-**Crystal Prestige** includes 28 designs. Find them in Design Studio under numbers **619–646**. Try **625 Silver Flow** for a brushed metal case with glass pipes, **628 Piston Blue** for a mechanical layout, or **644 Vault Ice** with the Original coolant colour for ice blue water. Under **Sensors**, switch on **Extra readings** to reveal more options for cores, the motherboard and integrated graphics. Available readings depend on the hardware and the layout.
+**Crystal Prestige** includes 28 designs. Find them in Design Studio under numbers **598–625**. Try **604 Silver Flow** for a brushed metal case with glass pipes, **607 Piston Blue** for a mechanical layout, or **623 Vault Ice** with the Original coolant colour for ice blue water. Under **Sensors**, switch on **Extra readings** to reveal more options for cores, the motherboard and integrated graphics. Available readings depend on the hardware and the layout.
 
-- New profiles start with **625 Silver Flow**, a **460 px** vertical sidebar and **Crystal Ultra**. Existing profiles keep their saved widths.
-- **508 hybrid layouts** keep animated processor instruments and use the lower panels for memory, drive and network readings. You can enable motherboard and integrated graphics readings in Sensors.
+- New profiles start with **604 Silver Flow**, a **460 px** vertical sidebar and **Crystal Ultra**. Existing profiles keep their saved widths.
+- **Hybrid layouts** keep animated processor instruments and use the lower panels for memory, drive and network readings. You can enable motherboard and integrated graphics readings in Sensors.
 - **Hardware Elite** uses glass readouts across all 42 layouts. The core tubes have been removed from this collection. In the All layout, motherboard readings and available supply voltages sit below the CPU, with integrated graphics below the GPU.
 - The 22 **Beyond Art** designs give the readings more space. The 206 **TwinPort** designs keep the processors side by side on vertical edges.
-- The ten standalone **Kinetic** designs (271–280) have been retired. Saved profiles using them open with Silver Flow and keep their other settings. Other design numbers remain unchanged.
+- The new catalogue numbers every design from 1 to 895. Search by name when using a screenshot or note from an older version.
 
 ## Clear Panel
 
-The screenshots use simulated readings. Explore [all 715 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs) in the gallery and switch between Cold and Hot.
+The screenshots use simulated readings. Explore [all 895 designs](https://nemesis122.github.io/NemeSIS-Pulse/#designs) in the gallery and switch between Cold and Hot.
 
-**Clear Panel** includes 18 designs, numbered **601–618**. Keep an eye on clocks, power, voltage and fan speeds while a waterfall, a needle or a mechanical movement responds to your PC. Readings start in white. The core tubes follow each design’s palette and warnings still turn red.
+**Clear Panel** includes 18 designs, numbered **580–597**. Keep an eye on clocks, power, voltage and fan speeds while a waterfall, a needle or a mechanical movement responds to your PC. Readings start in white. The core tubes follow each design’s palette and warnings still turn red.
 
 ![Sapphire Gauge, Forest Falls and Arc Current at different loads](gallery/clear-panel.png)
 
-- **601 Sapphire Gauge** uses a blue dial to show changes in load.
-- **602 Forest Falls** adds spray and foam at the foot of the waterfall. Try Signature optics with the inlet, realistic water and Ultra or Crystal Ultra enabled.
-- **610 Arc Current** sends a violet arc across the instruments. **615 Swiss Mechanical** uses gears and small moving markers.
-- **616 White Water** and **618 White Metal** show upload and download separately, even at low transfer rates. At zero traffic the highlights stop.
+- **580 Sapphire Gauge** uses a blue dial to show changes in load.
+- **581 Forest Falls** adds spray and foam at the foot of the waterfall. Try Signature optics with the inlet, realistic water and Ultra or Crystal Ultra enabled.
+- **589 Arc Current** sends a violet arc across the instruments. **594 Swiss Mechanical** uses gears and small moving markers.
+- **595 White Water** and **597 White Metal** show upload and download separately, even at low transfer rates. At zero traffic the highlights stop.
 
 ![Swiss Mechanical, White Water and White Metal](gallery/clear-motion.png)
 
@@ -75,39 +82,39 @@ Search across collections as you type. Read and write rates use separate lines w
 
 Fourteen machines each have three layouts. **Original** puts detailed readings on the hardware, **Focus** highlights temperature and load, and **All** integrates additional readings into the machine. For the full layout, place Pulse on the left or right. On the top and bottom edges, the readings sit beside a compact view of the machine.
 
-Search for **H11** to try **595–597 Quantum Cooling**. GPU load changes the water level in three glass chambers. Heat changes the coolant colour independently for the CPU and GPU. **H08 Twin Vortex** has two counter-rotating currents, and **H12 Liquid V12** has twelve moving pistons.
+Search for **H11** to try **574–576 Quantum Cooling**. GPU load changes the water level in three glass chambers. Heat changes the coolant colour independently for the CPU and GPU. **H08 Twin Vortex** has two counter-rotating currents, and **H12 Liquid V12** has twelve moving pistons.
 
 ![Twin Vortex, Quantum Cooling and Liquid V12 at three simulated loads](gallery/elite.png)
 
 ## Titanium Series
 
-Twelve glass instruments pair dark metal housings with moving water. Start with **522 Titanium Reservoir**, **532 Titanium Jet Black** or **533 Titanium True Horizon**.
+Twelve glass instruments pair dark metal housings with moving water. Start with **501 Titanium Reservoir**, **511 Titanium Jet Black** or **512 Titanium True Horizon**.
 
 ![Titanium Reservoir, Titanium Jet Black and Titanium True Horizon](gallery/titanium.png)
 
 ## Beyond Art
 
-Choose from 22 animated scenes. Try **534 Exploded Hardware** for an inside view of a PC, **539 Mechanical Wings** for motion driven by load or **544 Crystal Whirlpool** for swirling water.
+Choose from 22 animated scenes. Try **513 Exploded Hardware** for an inside view of a PC, **518 Mechanical Wings** for motion driven by load or **523 Crystal Whirlpool** for swirling water.
 
 ![Exploded Hardware, Mechanical Wings and Crystal Whirlpool](gallery/beyond-art.png)
 
 ## Beyond Monitor
 
-Choose **556 Monitor Classic**, **557 Monitor Precision** or **558 Monitor Twin** for a denser view of the readings. Mainboard sensors, integrated graphics and additional fans appear when supported and enabled.
+Choose **535 Monitor Classic**, **536 Monitor Precision** or **537 Monitor Twin** for a denser view of the readings. Mainboard sensors, integrated graphics and additional fans appear when supported and enabled.
 
 ![Monitor Classic, Monitor Precision and Monitor Twin](gallery/beyond-monitor.png)
 
 ## Earlier collections
 
-**Worlds** brings 25 animated scenes to the sidebar. Try 281 Golden Duet for a pair of gold figures, 283 V12 Black Edition for a working engine or 304 Mechanical Eagle for moving wings. The lower panels show memory, drive and network readings.
+**Worlds** brings 25 animated scenes to the sidebar. Try 260 Golden Duet for a pair of gold figures, 262 V12 Black Edition for a working engine or 283 Mechanical Eagle for moving wings. The lower panels show memory, drive and network readings.
 
 ![Worlds with simulated readings in Golden Duet, V12 Black Edition and Mechanical Eagle](gallery/worlds.png)
 
-**TwinPort** places the CPU and GPU side by side in 206 layouts based on existing artwork. Use the left or right screen edge and enable both processors to see the two columns. Try 393 Twin Cylinders or look up T88 in Design Studio.
+**TwinPort** places the CPU and GPU side by side in 206 layouts based on existing artwork. Use the left or right screen edge and enable both processors to see the two columns. Try 372 Twin Cylinders or look up T88 in Design Studio.
 
 ![TwinPort showing Twin Cylinders, Golden Duet and Porthole at three loads](gallery/twinport.png)
 
-**Crystal Classic** adds ten designs with separate CPU and GPU panels. Start with 512 Reservoir, or compare temperature and load on separate scales in 520 Dual Thermometers and 521 Linear Gauges.
+**Crystal Classic** adds ten designs with separate CPU and GPU panels. Start with 491 Reservoir, or compare temperature and load on separate scales in 499 Dual Thermometers and 500 Linear Gauges.
 
 ![Crystal Classic showing Reservoir, Dual Thermometers and Linear Gauges](gallery/classic.png)
 
@@ -115,9 +122,9 @@ All images use simulated readings. Choose **Load test** in Design Studio to see 
 
 ## Elemental
 
-Explore electric arcs in 235 Tesla Chamber and 239 High Voltage, or try 236 Plasma Sphere.
+Explore electric arcs in 232 Tesla Chamber and 235 High Voltage, or try 233 Plasma Sphere.
 
-![235 Tesla Chamber, 236 Plasma Sphere and 239 High Voltage at three simulated loads](gallery/elemental.png)
+![232 Tesla Chamber, 233 Plasma Sphere and 235 High Voltage at three simulated loads](gallery/elemental.png)
 
 ## Crystal Hardware
 
@@ -142,7 +149,11 @@ The extra panels appear when sensors report values and Essentials is off. Use th
 4. Select a monitor and edge under **Position & Layout**. Turn on **Reserve space** to keep maximised windows clear of Pulse.
 5. Choose devices in **Sensors** and save your layout in **Profiles**.
 
-**Updating** · Exit Pulse from the notification area. Keep a backup of `pulse-settings.json` and place it beside the new EXE to keep your profiles and favourites. The automatic archives labelled “Source code” contain this public website and its documentation. Use the Windows ZIP to run Pulse.
+**Moving from 1.9.0 or earlier** · Exit Pulse from the notification area and keep your existing folder as a backup. Extract 2.0.0 to a new folder. The new catalogue uses consecutive design numbers. Version 2.0.0 stores settings in `pulse-catalog-settings.json`. The old `pulse-settings.json` remains intact. Set up your designs, profiles and favourites again. Renaming the old file will not convert the design numbers.
+
+**Saving a 2.0.0 setup** · Choose **Profiles → Export** to save your settings, profiles, favourites and menu language. Choose **Import** to restore a compatible file. After you confirm, Pulse backs up the current settings in `Backups` and applies the imported setup. Windows startup and administrator preferences stay local. Keep exported files private because they may include device names.
+
+The automatic GitHub source archives contain the website and documentation. To run Pulse, use the Windows x64 ZIP.
 
 ## Water Lab, Crystal Atelier and Pulse Elements
 
@@ -167,7 +178,7 @@ Use the vertical sidebar on the left or right, or a compact horizontal bar on th
 
 ## Design Studio
 
-![All 715 designs in Design Studio with Blackwater selected](docs/art/settings-designs.png)
+![Design Studio with 895 designs and Deep Current selected](docs/art/settings-designs.png)
 
 Hover over a card to preview movement. Select its heart to keep a favourite. Design Studio supports English and German. The sidebar labels stay in English.
 
